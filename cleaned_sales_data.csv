@@ -1,0 +1,1001 @@
+Order_ID,Order_Date,Customer,Product,Category,Region,Quantity,Unit_Price,Sales,Profit,Age_Group
+ORD-00001,2024-05-22,Customer_027,Mouse,Accessories,Hyderabad,1,3053,3053,339.56,36-45
+ORD-00002,2024-01-31,Customer_024,Tablet,Electronics,Lahore,2,68698,137396,21362.39,18-25
+ORD-00003,2025-10-27,Customer_140,Monitor,Electronics,Peshawar,1,61781,61781,6160.15,26-35
+ORD-00004,2024-01-07,Customer_041,Monitor,Electronics,Hyderabad,8,63618,508944,60843.07,26-35
+ORD-00005,2024-12-10,Customer_027,USB Drive,Storage,Karachi,6,1638,9828,873.41,36-45
+ORD-00006,2025-09-10,Customer_068,USB Drive,Storage,Faisalabad,2,1970,3940,1031.78,36-45
+ORD-00007,2025-01-22,Customer_021,Laptop,Electronics,Quetta,8,160284,1282272,104128.87,46-55
+ORD-00008,2024-03-12,Customer_012,Headphones,Accessories,Hyderabad,6,12459,74754,7331.29,18-25
+ORD-00009,2024-04-13,Customer_098,Monitor,Electronics,Islamabad,5,30229,151145,39876.5,26-35
+ORD-00010,2024-08-02,Customer_069,Webcam,Electronics,Hyderabad,6,6664,39984,5699.53,18-25
+ORD-00011,2025-01-23,Customer_070,Mouse,Accessories,Hyderabad,3,2805,8415,764.51,26-35
+ORD-00012,2024-02-27,Customer_059,Tablet,Electronics,Faisalabad,4,74866,299464,39250.95,36-45
+ORD-00013,2024-08-04,Customer_146,Laptop,Electronics,Hyderabad,6,142581,855486,100036.44,18-25
+ORD-00014,2025-10-20,Customer_118,Printer,Office,Lahore,4,50717,202868,30208.66,18-25
+ORD-00015,2025-07-05,Customer_068,Headphones,Accessories,Hyderabad,3,7040,21120,4989.54,36-45
+ORD-00016,2024-05-21,Customer_131,Smartphone,Electronics,Peshawar,7,144700,1012900,142311.55,36-45
+ORD-00017,2024-06-12,Customer_109,Mouse,Accessories,Quetta,1,1698,1698,149.78,26-35
+ORD-00018,2025-04-24,Customer_136,Mouse,Accessories,Islamabad,7,3926,27482,5468.15,36-45
+ORD-00019,2025-11-29,Customer_138,Tablet,Electronics,Faisalabad,1,74583,74583,17167.55,46-55
+ORD-00020,2024-06-10,Customer_117,Headphones,Accessories,Karachi,6,4827,28962,3573.19,18-25
+ORD-00021,2025-10-02,Customer_077,Headphones,Accessories,Faisalabad,3,11317,33951,9443.71,46-55
+ORD-00022,2024-06-14,Customer_139,Tablet,Electronics,Faisalabad,4,40016,160064,22965.74,36-45
+ORD-00023,2024-01-20,Customer_029,Tablet,Electronics,Islamabad,1,69252,69252,9074.71,26-35
+ORD-00024,2025-08-03,Customer_021,Headphones,Accessories,Karachi,4,3949,15796,1741.0,18-25
+ORD-00025,2024-05-11,Customer_122,Webcam,Electronics,Quetta,2,12727,25454,6146.09,56+
+ORD-00026,2025-03-09,Customer_055,Keyboard,Accessories,Quetta,5,5822,29110,7804.63,26-35
+ORD-00027,2025-10-27,Customer_096,Monitor,Electronics,Peshawar,5,51148,255740,76411.87,18-25
+ORD-00028,2024-03-06,Customer_087,Tablet,Electronics,Karachi,8,37930,303440,33978.12,18-25
+ORD-00029,2025-12-25,Customer_016,Smartphone,Electronics,Lahore,4,97728,390912,20248.35,46-55
+ORD-00030,2024-08-31,Customer_072,Mouse,Accessories,Hyderabad,1,3506,3506,237.41,36-45
+ORD-00031,2025-08-07,Customer_148,Webcam,Electronics,Peshawar,4,12834,51336,4264.89,46-55
+ORD-00032,2024-04-09,Customer_111,Monitor,Electronics,Islamabad,8,51677,413416,40350.43,36-45
+ORD-00033,2024-02-25,Customer_026,USB Drive,Storage,Karachi,7,2412,16884,4490.45,36-45
+ORD-00034,2024-07-13,Customer_138,USB Drive,Storage,Peshawar,6,947,5682,637.32,56+
+ORD-00035,2024-09-12,Customer_020,Keyboard,Accessories,Peshawar,7,3003,21021,2514.87,26-35
+ORD-00036,2025-07-07,Customer_004,Tablet,Electronics,Karachi,2,33315,66630,14194.6,36-45
+ORD-00037,2024-08-06,Customer_103,Monitor,Electronics,Karachi,3,51634,154902,26551.8,46-55
+ORD-00038,2024-09-28,Customer_117,Keyboard,Accessories,Islamabad,7,1517,10619,3146.7,36-45
+ORD-00039,2024-08-10,Customer_015,USB Drive,Storage,Quetta,8,1134,9072,884.29,46-55
+ORD-00040,2024-02-21,Customer_150,Tablet,Electronics,Peshawar,1,79019,79019,10146.13,36-45
+ORD-00041,2024-03-23,Customer_048,Tablet,Electronics,Karachi,3,33727,101181,29362.19,36-45
+ORD-00042,2025-08-06,Customer_064,Smartphone,Electronics,Quetta,2,101657,203314,30689.01,18-25
+ORD-00043,2025-08-20,Customer_145,Smartphone,Electronics,Quetta,1,61491,61491,9519.19,26-35
+ORD-00044,2024-11-17,Customer_062,Printer,Office,Islamabad,5,31386,156930,34121.52,26-35
+ORD-00045,2025-04-13,Customer_081,USB Drive,Storage,Faisalabad,3,3251,9753,2061.54,18-25
+ORD-00046,2025-07-30,Customer_026,Mouse,Accessories,Karachi,1,4554,4554,934.89,26-35
+ORD-00047,2024-12-23,Customer_018,Tablet,Electronics,Lahore,4,63153,252612,29378.8,18-25
+ORD-00048,2025-07-10,Customer_078,Printer,Office,Quetta,5,28338,141690,22606.09,26-35
+ORD-00049,2024-11-02,Customer_027,Tablet,Electronics,Lahore,1,73769,73769,18757.69,36-45
+ORD-00050,2025-07-20,Customer_040,Headphones,Accessories,Islamabad,2,17577,35154,2698.39,26-35
+ORD-00051,2025-12-04,Customer_068,Headphones,Accessories,Quetta,4,14757,59028,8011.28,26-35
+ORD-00052,2025-03-09,Customer_071,Webcam,Electronics,Karachi,5,4832,24160,1765.48,26-35
+ORD-00053,2024-09-25,Customer_042,Laptop,Electronics,Hyderabad,6,191072,1146432,94815.56,26-35
+ORD-00054,2024-03-18,Customer_039,Webcam,Electronics,Quetta,7,13189,92323,4839.33,56+
+ORD-00055,2025-03-16,Customer_033,Laptop,Electronics,Karachi,6,166350,998100,187773.82,36-45
+ORD-00056,2024-02-10,Customer_092,Headphones,Accessories,Lahore,6,17728,106368,30131.08,36-45
+ORD-00057,2025-02-20,Customer_040,Monitor,Electronics,Lahore,2,48178,96356,23610.02,18-25
+ORD-00058,2024-07-02,Customer_086,Keyboard,Accessories,Faisalabad,3,8720,26160,4004.41,36-45
+ORD-00059,2025-12-19,Customer_028,USB Drive,Storage,Peshawar,4,1592,6368,571.84,18-25
+ORD-00060,2025-04-16,Customer_090,Laptop,Electronics,Islamabad,8,119154,953232,95221.4,26-35
+ORD-00061,2025-02-12,Customer_085,Monitor,Electronics,Islamabad,4,26550,106200,22833.88,56+
+ORD-00062,2025-02-13,Customer_138,Mouse,Accessories,Islamabad,5,3676,18380,3866.61,36-45
+ORD-00063,2024-07-01,Customer_149,Laptop,Electronics,Islamabad,2,204955,409910,119939.73,36-45
+ORD-00064,2024-11-17,Customer_112,Laptop,Electronics,Quetta,2,168193,336386,53364.59,36-45
+ORD-00065,2024-07-13,Customer_066,Tablet,Electronics,Karachi,2,55244,110488,30370.52,46-55
+ORD-00066,2025-07-05,Customer_051,USB Drive,Storage,Islamabad,1,2629,2629,739.78,46-55
+ORD-00067,2025-09-30,Customer_081,USB Drive,Storage,Hyderabad,2,3220,6440,1804.44,26-35
+ORD-00068,2025-02-22,Customer_084,Mouse,Accessories,Peshawar,5,4954,24770,3153.75,18-25
+ORD-00069,2025-01-23,Customer_045,Headphones,Accessories,Quetta,3,6143,18429,2858.55,26-35
+ORD-00070,2024-01-01,Customer_078,Smartphone,Electronics,Islamabad,5,146450,732250,136919.26,26-35
+ORD-00071,2024-11-25,Customer_120,Monitor,Electronics,Peshawar,7,63009,441063,88947.14,26-35
+ORD-00072,2024-06-22,Customer_022,Webcam,Electronics,Islamabad,4,12375,49500,8330.68,56+
+ORD-00073,2024-08-28,Customer_080,Tablet,Electronics,Lahore,6,36120,216720,55178.18,46-55
+ORD-00074,2025-05-01,Customer_019,Monitor,Electronics,Peshawar,3,26600,79800,4911.96,26-35
+ORD-00075,2025-05-21,Customer_103,USB Drive,Storage,Lahore,4,3442,13768,3085.25,36-45
+ORD-00076,2024-04-19,Customer_109,Keyboard,Accessories,Lahore,1,8812,8812,2094.97,26-35
+ORD-00077,2024-05-04,Customer_117,Keyboard,Accessories,Lahore,8,1911,15288,2894.8,56+
+ORD-00078,2025-05-31,Customer_110,Webcam,Electronics,Faisalabad,6,11251,67506,13714.73,26-35
+ORD-00079,2025-05-01,Customer_116,Tablet,Electronics,Islamabad,8,88799,710392,63785.73,26-35
+ORD-00080,2024-09-01,Customer_071,Monitor,Electronics,Peshawar,5,59163,295815,50628.52,26-35
+ORD-00081,2024-11-23,Customer_139,Mouse,Accessories,Karachi,5,2720,13600,1603.83,36-45
+ORD-00082,2024-06-05,Customer_055,Keyboard,Accessories,Karachi,3,3394,10182,1484.12,26-35
+ORD-00083,2025-03-01,Customer_016,USB Drive,Storage,Lahore,7,1855,12985,2410.7,36-45
+ORD-00084,2024-01-21,Customer_148,USB Drive,Storage,Peshawar,7,2892,20244,5800.22,46-55
+ORD-00085,2025-02-03,Customer_108,Webcam,Electronics,Quetta,1,9763,9763,1216.99,26-35
+ORD-00086,2025-03-22,Customer_125,Tablet,Electronics,Karachi,4,61996,247984,26002.46,26-35
+ORD-00087,2025-02-18,Customer_043,USB Drive,Storage,Faisalabad,6,3239,19434,4271.31,56+
+ORD-00088,2025-02-07,Customer_145,Webcam,Electronics,Hyderabad,3,14195,42585,7815.66,36-45
+ORD-00089,2025-04-17,Customer_047,Laptop,Electronics,Karachi,2,174246,348492,54766.63,18-25
+ORD-00090,2024-11-30,Customer_087,Headphones,Accessories,Faisalabad,7,8363,58541,6024.75,18-25
+ORD-00091,2024-03-24,Customer_121,USB Drive,Storage,Karachi,5,2226,11130,1258.45,18-25
+ORD-00092,2024-03-11,Customer_011,Tablet,Electronics,Faisalabad,1,52935,52935,5614.05,36-45
+ORD-00093,2025-09-28,Customer_040,Laptop,Electronics,Lahore,4,116130,464520,120685.65,46-55
+ORD-00094,2024-08-11,Customer_120,Keyboard,Accessories,Hyderabad,8,6984,55872,4391.39,26-35
+ORD-00095,2024-04-27,Customer_042,Headphones,Accessories,Islamabad,6,5749,34494,6949.62,18-25
+ORD-00096,2025-01-19,Customer_102,Mouse,Accessories,Hyderabad,1,3355,3355,650.7,26-35
+ORD-00097,2025-10-04,Customer_063,Monitor,Electronics,Karachi,2,63803,127606,28411.94,56+
+ORD-00098,2024-02-12,Customer_089,Headphones,Accessories,Quetta,2,16045,32090,9497.39,36-45
+ORD-00099,2024-12-15,Customer_004,USB Drive,Storage,Faisalabad,6,782,4692,828.09,56+
+ORD-00100,2025-01-05,Customer_118,USB Drive,Storage,Hyderabad,8,932,7456,1180.89,46-55
+ORD-00101,2025-10-28,Customer_070,Keyboard,Accessories,Quetta,7,2942,20594,4807.65,18-25
+ORD-00102,2025-08-29,Customer_069,Tablet,Electronics,Islamabad,8,60465,483720,76860.02,36-45
+ORD-00103,2024-09-06,Customer_119,Monitor,Electronics,Quetta,2,43279,86558,23405.96,36-45
+ORD-00104,2024-11-28,Customer_047,Smartphone,Electronics,Peshawar,7,128184,897288,51302.44,36-45
+ORD-00105,2025-09-02,Customer_071,Monitor,Electronics,Quetta,6,41931,251586,33985.42,26-35
+ORD-00106,2025-02-20,Customer_126,Laptop,Electronics,Quetta,4,101221,404884,44674.5,36-45
+ORD-00107,2025-04-03,Customer_005,Monitor,Electronics,Karachi,8,67329,538632,122786.87,18-25
+ORD-00108,2024-11-09,Customer_149,Headphones,Accessories,Islamabad,4,9625,38500,8583.45,26-35
+ORD-00109,2025-07-17,Customer_085,Webcam,Electronics,Islamabad,6,10971,65826,19692.37,26-35
+ORD-00110,2024-05-03,Customer_050,Webcam,Electronics,Islamabad,5,9023,45115,5091.27,56+
+ORD-00111,2025-05-10,Customer_071,Mouse,Accessories,Hyderabad,3,2369,7107,739.81,46-55
+ORD-00112,2024-10-30,Customer_059,Smartphone,Electronics,Islamabad,5,66352,331760,85646.2,26-35
+ORD-00113,2024-05-09,Customer_071,Keyboard,Accessories,Karachi,5,1615,8075,1833.06,36-45
+ORD-00114,2025-10-15,Customer_126,Laptop,Electronics,Karachi,5,181411,907055,259438.05,18-25
+ORD-00115,2024-12-14,Customer_048,Laptop,Electronics,Karachi,5,151524,757620,128551.86,56+
+ORD-00116,2025-02-14,Customer_126,Headphones,Accessories,Karachi,8,4869,38952,9953.36,46-55
+ORD-00117,2025-07-30,Customer_078,Smartphone,Electronics,Karachi,1,79774,79774,6964.22,26-35
+ORD-00118,2025-09-12,Customer_058,Monitor,Electronics,Faisalabad,2,61573,123146,29691.84,36-45
+ORD-00119,2024-10-31,Customer_110,Tablet,Electronics,Islamabad,7,59524,416668,115469.58,36-45
+ORD-00120,2024-07-31,Customer_055,Smartphone,Electronics,Islamabad,1,66013,66013,18938.97,18-25
+ORD-00121,2024-03-17,Customer_041,Mouse,Accessories,Karachi,3,2764,8292,774.92,46-55
+ORD-00122,2024-10-25,Customer_009,USB Drive,Storage,Lahore,8,3323,26584,5275.67,36-45
+ORD-00123,2024-03-13,Customer_060,Headphones,Accessories,Islamabad,5,14517,72585,19227.89,46-55
+ORD-00124,2024-08-18,Customer_039,Smartphone,Electronics,Islamabad,4,151447,605788,47671.93,36-45
+ORD-00125,2024-11-10,Customer_146,Keyboard,Accessories,Islamabad,2,1988,3976,363.73,18-25
+ORD-00126,2025-12-17,Customer_104,Webcam,Electronics,Islamabad,2,11679,23358,5189.44,26-35
+ORD-00127,2024-02-10,Customer_111,Tablet,Electronics,Hyderabad,8,58688,469504,32917.14,18-25
+ORD-00128,2025-11-21,Customer_148,Printer,Office,Quetta,5,19695,98475,7172.1,56+
+ORD-00129,2024-06-28,Customer_121,Laptop,Electronics,Quetta,5,165529,827645,49706.64,46-55
+ORD-00130,2025-03-22,Customer_126,Webcam,Electronics,Karachi,5,6973,34865,10432.88,46-55
+ORD-00131,2025-11-17,Customer_027,Webcam,Electronics,Faisalabad,6,10690,64140,8551.6,26-35
+ORD-00132,2024-10-22,Customer_103,Keyboard,Accessories,Faisalabad,6,4872,29232,6530.97,18-25
+ORD-00133,2024-09-15,Customer_083,Tablet,Electronics,Karachi,1,59807,59807,4307.0,46-55
+ORD-00134,2025-04-18,Customer_106,USB Drive,Storage,Karachi,1,3193,3193,853.62,56+
+ORD-00135,2025-10-02,Customer_114,Monitor,Electronics,Faisalabad,6,65804,394824,94406.68,18-25
+ORD-00136,2024-10-21,Customer_113,Laptop,Electronics,Hyderabad,4,125003,500012,93654.7,26-35
+ORD-00137,2025-09-15,Customer_062,Webcam,Electronics,Hyderabad,2,4472,8944,2623.16,18-25
+ORD-00138,2025-02-21,Customer_024,Keyboard,Accessories,Lahore,5,6012,30060,1605.76,46-55
+ORD-00139,2024-06-06,Customer_128,Mouse,Accessories,Hyderabad,8,1762,14096,2987.33,46-55
+ORD-00140,2025-04-28,Customer_063,Headphones,Accessories,Peshawar,5,9807,49035,12684.42,18-25
+ORD-00141,2025-09-05,Customer_131,Tablet,Electronics,Hyderabad,3,55138,165414,16153.11,26-35
+ORD-00142,2025-02-28,Customer_088,Keyboard,Accessories,Faisalabad,2,3763,7526,1830.09,36-45
+ORD-00143,2024-11-01,Customer_149,Tablet,Electronics,Hyderabad,5,83775,418875,21212.38,26-35
+ORD-00144,2024-12-19,Customer_086,Webcam,Electronics,Quetta,3,11316,33948,6268.33,46-55
+ORD-00145,2024-07-12,Customer_062,Tablet,Electronics,Quetta,7,59841,418887,118634.27,26-35
+ORD-00146,2025-04-29,Customer_098,USB Drive,Storage,Peshawar,4,2182,8728,531.64,26-35
+ORD-00147,2025-08-27,Customer_085,Keyboard,Accessories,Faisalabad,8,1803,14424,1176.44,36-45
+ORD-00148,2025-04-12,Customer_004,Mouse,Accessories,Hyderabad,8,1616,12928,2346.27,36-45
+ORD-00149,2024-06-07,Customer_020,Keyboard,Accessories,Peshawar,7,8634,60438,12915.32,26-35
+ORD-00150,2025-10-27,Customer_021,Headphones,Accessories,Faisalabad,6,13211,79266,17690.28,26-35
+ORD-00151,2025-05-14,Customer_139,Printer,Office,Karachi,7,38752,271264,56070.21,56+
+ORD-00152,2024-10-21,Customer_059,Smartphone,Electronics,Hyderabad,2,101543,203086,42199.29,36-45
+ORD-00153,2025-12-21,Customer_026,Mouse,Accessories,Peshawar,7,1606,11242,2699.12,26-35
+ORD-00154,2024-11-28,Customer_015,Keyboard,Accessories,Islamabad,5,8900,44500,2547.04,36-45
+ORD-00155,2025-06-27,Customer_106,Printer,Office,Quetta,6,46225,277350,23960.95,18-25
+ORD-00156,2025-01-26,Customer_062,Keyboard,Accessories,Peshawar,3,2934,8802,613.87,26-35
+ORD-00157,2024-09-17,Customer_118,Smartphone,Electronics,Islamabad,3,100866,302598,50015.66,26-35
+ORD-00158,2025-07-13,Customer_041,Laptop,Electronics,Karachi,8,208123,1664984,202974.73,36-45
+ORD-00159,2025-03-10,Customer_065,Webcam,Electronics,Peshawar,6,13626,81756,10202.21,26-35
+ORD-00160,2024-04-19,Customer_061,Headphones,Accessories,Peshawar,4,9302,37208,9798.13,26-35
+ORD-00161,2024-10-29,Customer_006,Smartphone,Electronics,Faisalabad,6,117561,705366,210321.1,18-25
+ORD-00162,2025-12-03,Customer_013,USB Drive,Storage,Quetta,5,533,2665,510.3,36-45
+ORD-00163,2024-12-26,Customer_057,Webcam,Electronics,Hyderabad,5,7770,38850,7838.62,26-35
+ORD-00164,2025-11-06,Customer_036,Monitor,Electronics,Hyderabad,5,69417,347085,82916.64,56+
+ORD-00165,2024-02-04,Customer_149,Mouse,Accessories,Islamabad,1,3330,3330,823.02,46-55
+ORD-00166,2025-03-01,Customer_045,Keyboard,Accessories,Lahore,2,8951,17902,2215.87,18-25
+ORD-00167,2024-10-06,Customer_043,Keyboard,Accessories,Islamabad,6,5848,35088,6156.14,26-35
+ORD-00168,2025-04-24,Customer_020,Webcam,Electronics,Lahore,5,9549,47745,11986.77,36-45
+ORD-00169,2025-02-08,Customer_004,Monitor,Electronics,Islamabad,7,61524,430668,60915.3,26-35
+ORD-00170,2025-11-19,Customer_068,Tablet,Electronics,Quetta,2,59804,119608,17001.85,18-25
+ORD-00171,2025-04-27,Customer_007,USB Drive,Storage,Quetta,6,943,5658,1237.46,56+
+ORD-00172,2025-10-25,Customer_017,Tablet,Electronics,Hyderabad,6,89982,539892,109339.22,36-45
+ORD-00173,2024-05-23,Customer_012,Webcam,Electronics,Karachi,5,14637,73185,11129.53,26-35
+ORD-00174,2025-07-04,Customer_035,Headphones,Accessories,Peshawar,8,4902,39216,2913.67,46-55
+ORD-00175,2025-12-14,Customer_139,Webcam,Electronics,Peshawar,6,14985,89910,25835.21,46-55
+ORD-00176,2025-05-16,Customer_105,Smartphone,Electronics,Islamabad,3,148759,446277,95382.99,18-25
+ORD-00177,2024-08-29,Customer_093,Laptop,Electronics,Karachi,6,118477,710862,114339.15,18-25
+ORD-00178,2024-07-13,Customer_032,Printer,Office,Faisalabad,6,21968,131808,19709.9,26-35
+ORD-00179,2025-10-16,Customer_006,Webcam,Electronics,Karachi,2,14858,29716,3061.53,26-35
+ORD-00180,2024-07-29,Customer_018,Printer,Office,Faisalabad,4,26252,105008,25910.15,26-35
+ORD-00181,2024-08-26,Customer_085,Tablet,Electronics,Faisalabad,4,68429,273716,28463.14,36-45
+ORD-00182,2024-05-28,Customer_034,Keyboard,Accessories,Quetta,1,3771,3771,997.81,36-45
+ORD-00183,2024-01-27,Customer_034,Headphones,Accessories,Karachi,3,4801,14403,3100.45,56+
+ORD-00184,2024-06-27,Customer_068,Printer,Office,Karachi,4,56591,226364,29640.75,18-25
+ORD-00185,2024-03-06,Customer_122,Keyboard,Accessories,Peshawar,7,5809,40663,3188.48,26-35
+ORD-00186,2025-09-21,Customer_012,Printer,Office,Hyderabad,2,47622,95244,16759.1,26-35
+ORD-00187,2024-02-01,Customer_016,Tablet,Electronics,Peshawar,5,60018,300090,63269.53,46-55
+ORD-00188,2025-12-30,Customer_114,USB Drive,Storage,Karachi,7,3310,23170,1783.87,26-35
+ORD-00189,2024-10-08,Customer_150,Mouse,Accessories,Quetta,6,2015,12090,803.02,18-25
+ORD-00190,2025-04-09,Customer_130,Printer,Office,Quetta,7,57150,400050,73064.82,26-35
+ORD-00191,2025-11-01,Customer_142,USB Drive,Storage,Hyderabad,2,3374,6748,530.42,26-35
+ORD-00192,2025-02-27,Customer_087,Monitor,Electronics,Faisalabad,7,54593,382151,103953.77,26-35
+ORD-00193,2024-11-16,Customer_110,Webcam,Electronics,Islamabad,7,10815,75705,17594.08,26-35
+ORD-00194,2025-04-30,Customer_018,Headphones,Accessories,Karachi,6,5500,33000,7316.27,56+
+ORD-00195,2025-01-16,Customer_034,Mouse,Accessories,Quetta,2,4337,8674,643.1,26-35
+ORD-00196,2024-12-28,Customer_109,Laptop,Electronics,Faisalabad,6,177819,1066914,85948.27,46-55
+ORD-00197,2024-04-16,Customer_148,Laptop,Electronics,Quetta,5,168696,843480,108060.1,36-45
+ORD-00198,2024-04-20,Customer_090,Monitor,Electronics,Faisalabad,3,68039,204117,34811.61,18-25
+ORD-00199,2025-08-10,Customer_058,Tablet,Electronics,Faisalabad,6,37529,225174,54188.44,56+
+ORD-00200,2025-12-11,Customer_069,USB Drive,Storage,Karachi,1,2994,2994,845.12,46-55
+ORD-00201,2024-12-13,Customer_090,Keyboard,Accessories,Karachi,5,7256,36280,8729.05,56+
+ORD-00202,2024-03-12,Customer_037,Keyboard,Accessories,Hyderabad,3,6139,18417,3947.43,56+
+ORD-00203,2025-01-20,Customer_108,Laptop,Electronics,Peshawar,2,187794,375588,68590.13,46-55
+ORD-00204,2024-11-28,Customer_146,Printer,Office,Quetta,3,42251,126753,16212.89,18-25
+ORD-00205,2025-09-24,Customer_013,Mouse,Accessories,Hyderabad,1,2074,2074,185.32,26-35
+ORD-00206,2025-05-12,Customer_114,Mouse,Accessories,Peshawar,5,4429,22145,4771.91,26-35
+ORD-00207,2024-12-19,Customer_111,Headphones,Accessories,Karachi,4,15368,61472,10947.34,26-35
+ORD-00208,2024-02-16,Customer_057,Headphones,Accessories,Peshawar,8,11633,93064,20174.71,18-25
+ORD-00209,2024-08-04,Customer_036,Smartphone,Electronics,Faisalabad,1,42015,42015,4247.96,26-35
+ORD-00210,2025-05-24,Customer_111,Headphones,Accessories,Lahore,5,8375,41875,3349.84,56+
+ORD-00211,2025-05-27,Customer_144,Keyboard,Accessories,Faisalabad,7,5862,41034,9270.31,26-35
+ORD-00212,2024-02-13,Customer_112,Printer,Office,Karachi,2,44022,88044,23370.5,46-55
+ORD-00213,2025-08-10,Customer_104,Webcam,Electronics,Hyderabad,2,9129,18258,3540.95,26-35
+ORD-00214,2024-11-28,Customer_044,USB Drive,Storage,Faisalabad,5,971,4855,734.36,26-35
+ORD-00215,2024-04-18,Customer_063,Smartphone,Electronics,Peshawar,8,134857,1078856,77712.66,56+
+ORD-00216,2024-11-13,Customer_087,Smartphone,Electronics,Lahore,7,177353,1241471,86483.07,56+
+ORD-00217,2024-04-26,Customer_136,Printer,Office,Quetta,3,23005,69015,12258.5,36-45
+ORD-00218,2025-10-22,Customer_038,Monitor,Electronics,Lahore,6,48009,288054,66783.82,36-45
+ORD-00219,2025-09-08,Customer_040,Mouse,Accessories,Faisalabad,3,2896,8688,862.87,18-25
+ORD-00220,2025-07-31,Customer_149,Mouse,Accessories,Peshawar,3,4847,14541,2413.64,26-35
+ORD-00221,2024-03-10,Customer_121,Smartphone,Electronics,Peshawar,6,122873,737238,64684.78,56+
+ORD-00222,2025-06-03,Customer_019,Headphones,Accessories,Islamabad,5,12689,63445,4063.21,36-45
+ORD-00223,2024-10-20,Customer_020,Webcam,Electronics,Hyderabad,8,4616,36928,2371.61,36-45
+ORD-00224,2024-02-12,Customer_116,Mouse,Accessories,Faisalabad,7,4590,32130,6268.0,36-45
+ORD-00225,2025-05-28,Customer_039,Smartphone,Electronics,Karachi,4,124286,497144,100050.96,18-25
+ORD-00226,2024-03-27,Customer_130,Webcam,Electronics,Hyderabad,2,9626,19252,5690.82,36-45
+ORD-00227,2025-03-25,Customer_135,Keyboard,Accessories,Quetta,1,3529,3529,800.75,36-45
+ORD-00228,2024-10-16,Customer_100,Smartphone,Electronics,Peshawar,3,135393,406179,58170.11,46-55
+ORD-00229,2024-03-08,Customer_085,Printer,Office,Karachi,1,59345,59345,12570.83,18-25
+ORD-00230,2025-11-03,Customer_039,Tablet,Electronics,Islamabad,7,48621,340347,38458.85,56+
+ORD-00231,2025-11-02,Customer_101,Mouse,Accessories,Lahore,3,3665,10995,1402.5,18-25
+ORD-00232,2025-10-20,Customer_085,Smartphone,Electronics,Faisalabad,2,121155,242310,45973.6,18-25
+ORD-00233,2025-06-04,Customer_093,Keyboard,Accessories,Karachi,2,6792,13584,2956.07,36-45
+ORD-00234,2024-12-15,Customer_125,Printer,Office,Lahore,5,29813,149065,42899.76,36-45
+ORD-00235,2024-04-13,Customer_130,Monitor,Electronics,Faisalabad,3,35154,105462,7307.6,26-35
+ORD-00236,2025-09-24,Customer_034,Tablet,Electronics,Quetta,1,73380,73380,9846.94,18-25
+ORD-00237,2025-12-10,Customer_043,USB Drive,Storage,Hyderabad,3,1164,3492,332.48,46-55
+ORD-00238,2024-08-31,Customer_114,Webcam,Electronics,Quetta,1,10731,10731,1513.87,26-35
+ORD-00239,2024-11-12,Customer_121,Headphones,Accessories,Faisalabad,8,6833,54664,10031.0,36-45
+ORD-00240,2025-03-27,Customer_119,Monitor,Electronics,Faisalabad,6,69453,416718,119507.45,36-45
+ORD-00241,2024-06-14,Customer_052,Headphones,Accessories,Faisalabad,7,11239,78673,14307.86,26-35
+ORD-00242,2025-05-07,Customer_096,Smartphone,Electronics,Quetta,3,105536,316608,19960.54,36-45
+ORD-00243,2024-06-13,Customer_070,Mouse,Accessories,Peshawar,2,3135,6270,444.97,36-45
+ORD-00244,2024-08-15,Customer_116,Tablet,Electronics,Islamabad,3,84463,253389,40382.13,56+
+ORD-00245,2025-01-17,Customer_061,Laptop,Electronics,Peshawar,7,96980,678860,101227.18,26-35
+ORD-00246,2024-04-11,Customer_086,Mouse,Accessories,Faisalabad,6,2639,15834,903.28,36-45
+ORD-00247,2025-04-28,Customer_036,Keyboard,Accessories,Faisalabad,3,1813,5439,662.03,26-35
+ORD-00248,2024-03-22,Customer_005,Webcam,Electronics,Islamabad,8,14081,112648,5780.28,26-35
+ORD-00249,2025-09-15,Customer_136,Monitor,Electronics,Peshawar,3,60966,182898,52136.26,36-45
+ORD-00250,2024-02-18,Customer_062,Mouse,Accessories,Peshawar,5,2746,13730,1720.2,26-35
+ORD-00251,2025-05-26,Customer_138,Smartphone,Electronics,Karachi,8,56464,451712,35104.56,26-35
+ORD-00252,2025-03-15,Customer_001,Tablet,Electronics,Quetta,4,77090,308360,26486.34,46-55
+ORD-00253,2025-11-11,Customer_022,Printer,Office,Quetta,4,55399,221596,34157.23,18-25
+ORD-00254,2025-06-03,Customer_142,Printer,Office,Karachi,2,52475,104950,19522.85,26-35
+ORD-00255,2025-01-17,Customer_065,USB Drive,Storage,Hyderabad,8,678,5424,1133.17,56+
+ORD-00256,2024-09-03,Customer_027,Laptop,Electronics,Faisalabad,6,193352,1160112,77599.76,56+
+ORD-00257,2025-07-13,Customer_087,Smartphone,Electronics,Faisalabad,6,74972,449832,27477.5,18-25
+ORD-00258,2024-07-05,Customer_035,Keyboard,Accessories,Karachi,8,7196,57568,9765.42,26-35
+ORD-00259,2024-07-23,Customer_011,Webcam,Electronics,Islamabad,1,8807,8807,884.2,26-35
+ORD-00260,2024-09-16,Customer_010,Headphones,Accessories,Faisalabad,7,16359,114513,21271.67,56+
+ORD-00261,2024-02-18,Customer_085,Monitor,Electronics,Islamabad,5,48394,241970,64251.42,46-55
+ORD-00262,2025-03-26,Customer_099,Mouse,Accessories,Islamabad,6,4379,26274,7156.29,46-55
+ORD-00263,2025-06-15,Customer_069,Keyboard,Accessories,Faisalabad,8,7169,57352,10001.09,26-35
+ORD-00264,2024-07-03,Customer_140,Mouse,Accessories,Islamabad,7,1446,10122,1595.75,18-25
+ORD-00265,2024-10-29,Customer_079,Printer,Office,Peshawar,2,23247,46494,6136.28,46-55
+ORD-00266,2024-12-25,Customer_115,Smartphone,Electronics,Karachi,7,83684,585788,130303.39,36-45
+ORD-00267,2024-02-28,Customer_020,Printer,Office,Hyderabad,7,35993,251951,52876.28,36-45
+ORD-00268,2025-11-26,Customer_041,USB Drive,Storage,Karachi,6,2601,15606,3905.78,56+
+ORD-00269,2024-08-29,Customer_094,Keyboard,Accessories,Islamabad,8,1785,14280,1164.64,36-45
+ORD-00270,2025-04-05,Customer_095,USB Drive,Storage,Islamabad,1,2978,2978,263.13,18-25
+ORD-00271,2025-01-10,Customer_102,Webcam,Electronics,Islamabad,2,13403,26806,2263.06,46-55
+ORD-00272,2024-07-09,Customer_128,Headphones,Accessories,Quetta,4,4858,19432,1097.49,26-35
+ORD-00273,2025-12-21,Customer_115,USB Drive,Storage,Lahore,2,1572,3144,766.32,36-45
+ORD-00274,2024-05-18,Customer_019,Smartphone,Electronics,Peshawar,5,168765,843825,84420.12,56+
+ORD-00275,2024-11-23,Customer_089,Keyboard,Accessories,Hyderabad,8,2219,17752,4484.66,18-25
+ORD-00276,2025-12-29,Customer_045,Mouse,Accessories,Faisalabad,5,3257,16285,4280.36,18-25
+ORD-00277,2024-05-22,Customer_061,Printer,Office,Faisalabad,4,25953,103812,30757.74,18-25
+ORD-00278,2025-01-12,Customer_120,Webcam,Electronics,Faisalabad,1,9912,9912,1868.47,36-45
+ORD-00279,2024-03-08,Customer_080,Tablet,Electronics,Peshawar,3,70104,210312,57007.51,26-35
+ORD-00280,2024-03-16,Customer_033,Webcam,Electronics,Islamabad,7,10708,74956,19176.36,36-45
+ORD-00281,2024-12-18,Customer_033,Mouse,Accessories,Faisalabad,8,4616,36928,8125.17,36-45
+ORD-00282,2025-03-19,Customer_129,Tablet,Electronics,Faisalabad,3,80317,240951,70253.16,26-35
+ORD-00283,2024-06-17,Customer_042,Laptop,Electronics,Islamabad,2,157908,315816,27871.98,36-45
+ORD-00284,2024-03-21,Customer_065,Monitor,Electronics,Lahore,6,59006,354036,96910.8,26-35
+ORD-00285,2025-09-21,Customer_137,Tablet,Electronics,Karachi,5,38203,191015,39397.91,26-35
+ORD-00286,2024-06-06,Customer_044,Tablet,Electronics,Hyderabad,3,68784,206352,58893.22,56+
+ORD-00287,2024-01-30,Customer_021,Smartphone,Electronics,Karachi,6,50798,304788,78119.93,46-55
+ORD-00288,2025-03-02,Customer_008,Smartphone,Electronics,Peshawar,5,95262,476310,115143.06,18-25
+ORD-00289,2025-05-09,Customer_063,Tablet,Electronics,Faisalabad,5,72068,360340,104196.83,26-35
+ORD-00290,2024-03-02,Customer_041,USB Drive,Storage,Peshawar,5,2357,11785,804.25,26-35
+ORD-00291,2025-09-13,Customer_037,USB Drive,Storage,Islamabad,8,2402,19216,1940.93,18-25
+ORD-00292,2025-01-14,Customer_132,Printer,Office,Quetta,6,44130,264780,21895.07,46-55
+ORD-00293,2024-09-30,Customer_116,Mouse,Accessories,Lahore,6,2780,16680,2779.19,36-45
+ORD-00294,2025-01-28,Customer_108,Keyboard,Accessories,Lahore,2,1914,3828,469.13,26-35
+ORD-00295,2024-07-13,Customer_041,Keyboard,Accessories,Peshawar,6,6232,37392,8610.71,36-45
+ORD-00296,2025-05-24,Customer_006,Tablet,Electronics,Karachi,8,62686,501488,135285.87,36-45
+ORD-00297,2024-12-27,Customer_013,USB Drive,Storage,Karachi,8,1486,11888,1233.81,26-35
+ORD-00298,2025-10-31,Customer_121,Headphones,Accessories,Islamabad,8,12789,102312,27684.08,18-25
+ORD-00299,2024-05-17,Customer_068,Tablet,Electronics,Hyderabad,1,85520,85520,6574.29,18-25
+ORD-00300,2024-02-22,Customer_146,Printer,Office,Quetta,7,41982,293874,18017.59,46-55
+ORD-00301,2025-01-30,Customer_130,Monitor,Electronics,Peshawar,6,61256,367536,44894.68,56+
+ORD-00302,2025-11-27,Customer_031,Tablet,Electronics,Lahore,5,84087,420435,124983.84,36-45
+ORD-00303,2024-12-13,Customer_143,Mouse,Accessories,Islamabad,7,3857,26999,6715.31,46-55
+ORD-00304,2025-05-27,Customer_011,Keyboard,Accessories,Karachi,4,6435,25740,4563.2,36-45
+ORD-00305,2025-04-30,Customer_133,Laptop,Electronics,Peshawar,3,183531,550593,73372.12,18-25
+ORD-00306,2024-11-22,Customer_042,Keyboard,Accessories,Peshawar,3,4186,12558,3551.93,18-25
+ORD-00307,2025-06-05,Customer_137,Smartphone,Electronics,Peshawar,5,128178,640890,113327.78,26-35
+ORD-00308,2025-01-12,Customer_085,Smartphone,Electronics,Hyderabad,5,164490,822450,208850.66,46-55
+ORD-00309,2025-12-05,Customer_007,Mouse,Accessories,Quetta,7,3320,23240,5791.15,46-55
+ORD-00310,2025-08-15,Customer_148,Webcam,Electronics,Lahore,5,14741,73705,18111.23,46-55
+ORD-00311,2025-09-26,Customer_098,Laptop,Electronics,Lahore,8,112349,898792,162733.56,46-55
+ORD-00312,2024-04-22,Customer_049,Monitor,Electronics,Karachi,1,62523,62523,17947.31,26-35
+ORD-00313,2025-12-08,Customer_053,Webcam,Electronics,Peshawar,6,10861,65166,5725.34,26-35
+ORD-00314,2024-03-04,Customer_036,Tablet,Electronics,Quetta,8,87200,697600,182836.95,18-25
+ORD-00315,2025-01-20,Customer_081,Monitor,Electronics,Lahore,6,68399,410394,69599.85,46-55
+ORD-00316,2025-11-28,Customer_068,Webcam,Electronics,Quetta,6,12950,77700,10767.02,46-55
+ORD-00317,2024-11-01,Customer_058,Webcam,Electronics,Islamabad,4,8038,32152,3850.25,26-35
+ORD-00318,2024-11-20,Customer_123,Headphones,Accessories,Islamabad,4,14308,57232,12948.57,36-45
+ORD-00319,2025-11-23,Customer_140,Tablet,Electronics,Peshawar,5,48860,244300,19658.46,18-25
+ORD-00320,2024-10-21,Customer_021,USB Drive,Storage,Islamabad,6,1099,6594,808.51,56+
+ORD-00321,2025-07-05,Customer_070,Webcam,Electronics,Quetta,5,11849,59245,6131.66,46-55
+ORD-00322,2025-08-23,Customer_062,Headphones,Accessories,Lahore,3,4789,14367,2929.71,56+
+ORD-00323,2024-04-12,Customer_106,Laptop,Electronics,Islamabad,4,173616,694464,75147.35,46-55
+ORD-00324,2025-07-17,Customer_041,Webcam,Electronics,Peshawar,2,6252,12504,641.4,46-55
+ORD-00325,2024-10-21,Customer_083,Webcam,Electronics,Islamabad,8,14658,117264,11710.45,18-25
+ORD-00326,2025-07-01,Customer_010,Laptop,Electronics,Lahore,2,175498,350996,67929.43,36-45
+ORD-00327,2025-02-10,Customer_127,USB Drive,Storage,Lahore,3,648,1944,581.83,26-35
+ORD-00328,2025-09-09,Customer_028,Headphones,Accessories,Islamabad,1,3151,3151,392.61,56+
+ORD-00329,2025-05-20,Customer_035,Headphones,Accessories,Faisalabad,8,13507,108056,20079.52,46-55
+ORD-00330,2024-04-25,Customer_085,Tablet,Electronics,Lahore,8,47880,383040,37615.62,46-55
+ORD-00331,2024-12-11,Customer_076,Webcam,Electronics,Quetta,5,7050,35250,1886.62,46-55
+ORD-00332,2025-02-19,Customer_110,Monitor,Electronics,Quetta,3,65039,195117,51518.03,26-35
+ORD-00333,2024-07-08,Customer_036,Printer,Office,Peshawar,2,44269,88538,19240.54,46-55
+ORD-00334,2024-08-29,Customer_115,Printer,Office,Faisalabad,4,18447,73788,8500.11,18-25
+ORD-00335,2025-08-09,Customer_003,Headphones,Accessories,Islamabad,6,7947,47682,9327.32,46-55
+ORD-00336,2025-04-21,Customer_079,Printer,Office,Lahore,4,22071,88284,19152.91,46-55
+ORD-00337,2024-10-29,Customer_095,USB Drive,Storage,Quetta,5,3327,16635,1320.05,26-35
+ORD-00338,2025-04-10,Customer_096,Monitor,Electronics,Peshawar,4,33753,135012,22890.67,46-55
+ORD-00339,2025-11-11,Customer_056,Tablet,Electronics,Faisalabad,8,79633,637064,117461.49,26-35
+ORD-00340,2025-12-21,Customer_093,Monitor,Electronics,Karachi,2,59439,118878,19221.03,26-35
+ORD-00341,2025-06-01,Customer_052,Smartphone,Electronics,Quetta,2,56189,112378,28902.89,46-55
+ORD-00342,2025-06-16,Customer_114,Tablet,Electronics,Karachi,3,40783,122349,16153.67,26-35
+ORD-00343,2025-04-01,Customer_015,Monitor,Electronics,Peshawar,8,30959,247672,68041.03,18-25
+ORD-00344,2025-07-26,Customer_119,Keyboard,Accessories,Hyderabad,7,5242,36694,7007.74,18-25
+ORD-00345,2024-01-04,Customer_056,Headphones,Accessories,Quetta,1,9487,9487,1077.86,26-35
+ORD-00346,2024-03-06,Customer_139,Mouse,Accessories,Karachi,1,4270,4270,581.28,46-55
+ORD-00347,2024-07-03,Customer_035,Mouse,Accessories,Faisalabad,8,1059,8472,1031.66,56+
+ORD-00348,2025-01-21,Customer_097,USB Drive,Storage,Karachi,6,2066,12396,2009.82,26-35
+ORD-00349,2024-05-01,Customer_046,Tablet,Electronics,Quetta,3,72830,218490,57915.5,36-45
+ORD-00350,2024-01-04,Customer_006,USB Drive,Storage,Islamabad,3,3481,10443,3077.35,26-35
+ORD-00351,2024-08-23,Customer_064,Webcam,Electronics,Peshawar,7,12715,89005,12889.63,56+
+ORD-00352,2024-04-25,Customer_009,Printer,Office,Faisalabad,3,36064,108192,10507.62,36-45
+ORD-00353,2024-04-13,Customer_009,USB Drive,Storage,Peshawar,1,1485,1485,150.76,56+
+ORD-00354,2025-02-15,Customer_113,Smartphone,Electronics,Lahore,1,104155,104155,24490.51,18-25
+ORD-00355,2024-02-27,Customer_036,Tablet,Electronics,Quetta,4,79439,317756,84501.67,56+
+ORD-00356,2025-08-12,Customer_082,Headphones,Accessories,Quetta,4,16365,65460,18269.84,18-25
+ORD-00357,2024-05-26,Customer_134,Smartphone,Electronics,Lahore,6,102102,612612,76846.73,56+
+ORD-00358,2025-08-28,Customer_045,USB Drive,Storage,Hyderabad,5,1627,8135,530.72,26-35
+ORD-00359,2025-10-20,Customer_098,USB Drive,Storage,Faisalabad,8,692,5536,1622.45,18-25
+ORD-00360,2024-06-01,Customer_077,Tablet,Electronics,Peshawar,6,75633,453798,69921.72,26-35
+ORD-00361,2024-11-03,Customer_037,Keyboard,Accessories,Faisalabad,8,3474,27792,7290.82,36-45
+ORD-00362,2025-03-02,Customer_143,Webcam,Electronics,Quetta,1,13214,13214,2023.98,26-35
+ORD-00363,2024-12-04,Customer_021,Keyboard,Accessories,Peshawar,7,3489,24423,2778.09,36-45
+ORD-00364,2024-07-14,Customer_014,Printer,Office,Islamabad,2,53103,106206,24549.11,36-45
+ORD-00365,2025-08-24,Customer_144,USB Drive,Storage,Lahore,1,798,798,77.44,26-35
+ORD-00366,2024-01-16,Customer_055,Webcam,Electronics,Lahore,4,9455,37820,4757.64,36-45
+ORD-00367,2025-12-21,Customer_053,Mouse,Accessories,Peshawar,8,2787,22296,4992.22,26-35
+ORD-00368,2025-06-30,Customer_092,Monitor,Electronics,Islamabad,6,43550,261300,37931.73,36-45
+ORD-00369,2025-04-22,Customer_026,Headphones,Accessories,Faisalabad,6,11401,68406,18517.71,18-25
+ORD-00370,2025-02-27,Customer_012,Webcam,Electronics,Quetta,6,7328,43968,6273.19,56+
+ORD-00371,2025-08-21,Customer_149,Monitor,Electronics,Hyderabad,3,26062,78186,9006.52,36-45
+ORD-00372,2024-08-23,Customer_098,USB Drive,Storage,Quetta,5,1124,5620,556.65,36-45
+ORD-00373,2025-12-02,Customer_087,Monitor,Electronics,Islamabad,8,61086,488688,104409.16,36-45
+ORD-00374,2024-12-26,Customer_044,Webcam,Electronics,Lahore,8,11550,92400,8506.2,36-45
+ORD-00375,2025-07-09,Customer_016,Tablet,Electronics,Quetta,8,42061,336488,93955.81,26-35
+ORD-00376,2024-02-19,Customer_002,Laptop,Electronics,Peshawar,2,213887,427774,108868.05,18-25
+ORD-00377,2024-01-10,Customer_056,Keyboard,Accessories,Quetta,4,2056,8224,1865.14,36-45
+ORD-00378,2025-11-13,Customer_124,Webcam,Electronics,Hyderabad,6,4990,29940,6121.5,26-35
+ORD-00379,2025-02-25,Customer_004,Webcam,Electronics,Karachi,1,4108,4108,751.98,26-35
+ORD-00380,2024-01-18,Customer_129,Tablet,Electronics,Faisalabad,5,65110,325550,95832.1,46-55
+ORD-00381,2025-06-20,Customer_039,USB Drive,Storage,Lahore,3,938,2814,786.55,36-45
+ORD-00382,2025-02-10,Customer_021,Monitor,Electronics,Islamabad,5,48228,241140,28172.67,26-35
+ORD-00383,2025-12-14,Customer_058,USB Drive,Storage,Islamabad,8,2814,22512,2494.37,26-35
+ORD-00384,2025-01-21,Customer_142,Mouse,Accessories,Peshawar,1,1565,1565,236.82,26-35
+ORD-00385,2025-05-26,Customer_112,Laptop,Electronics,Hyderabad,1,182123,182123,16909.37,26-35
+ORD-00386,2024-08-23,Customer_055,Printer,Office,Faisalabad,2,52613,105226,29440.98,26-35
+ORD-00387,2024-03-17,Customer_072,Smartphone,Electronics,Quetta,8,111065,888520,54768.81,18-25
+ORD-00388,2024-11-18,Customer_005,Smartphone,Electronics,Lahore,1,87016,87016,24555.18,26-35
+ORD-00389,2024-11-02,Customer_042,Smartphone,Electronics,Quetta,3,144410,433230,122265.62,56+
+ORD-00390,2024-12-05,Customer_099,Monitor,Electronics,Faisalabad,7,69370,485590,133115.49,36-45
+ORD-00391,2024-12-20,Customer_014,Keyboard,Accessories,Karachi,2,5602,11204,2648.22,56+
+ORD-00392,2025-09-20,Customer_102,USB Drive,Storage,Faisalabad,4,811,3244,438.42,36-45
+ORD-00393,2025-04-06,Customer_126,Printer,Office,Lahore,1,59557,59557,7047.48,26-35
+ORD-00394,2025-08-22,Customer_098,Printer,Office,Karachi,7,46301,324107,31255.08,36-45
+ORD-00395,2024-03-25,Customer_069,Smartphone,Electronics,Lahore,5,104605,523025,119394.65,18-25
+ORD-00396,2024-04-19,Customer_024,USB Drive,Storage,Karachi,3,2095,6285,811.83,26-35
+ORD-00397,2024-04-14,Customer_034,Headphones,Accessories,Karachi,8,8896,71168,17104.28,26-35
+ORD-00398,2025-06-08,Customer_105,Keyboard,Accessories,Karachi,7,5176,36232,6856.77,36-45
+ORD-00399,2025-09-03,Customer_084,Laptop,Electronics,Faisalabad,2,136388,272776,51433.27,36-45
+ORD-00400,2024-03-27,Customer_144,USB Drive,Storage,Lahore,1,1695,1695,260.1,26-35
+ORD-00401,2024-10-02,Customer_078,Smartphone,Electronics,Islamabad,3,139806,419418,38743.92,26-35
+ORD-00402,2024-10-09,Customer_108,Webcam,Electronics,Islamabad,3,5036,15108,1386.94,26-35
+ORD-00403,2024-09-09,Customer_127,Webcam,Electronics,Quetta,2,9916,19832,2239.53,26-35
+ORD-00404,2024-11-07,Customer_002,Smartphone,Electronics,Peshawar,4,160025,640100,49123.25,56+
+ORD-00405,2025-03-16,Customer_035,Printer,Office,Islamabad,7,39596,277172,44362.97,46-55
+ORD-00406,2025-02-11,Customer_082,Printer,Office,Islamabad,4,49392,197568,25396.54,18-25
+ORD-00407,2025-02-06,Customer_094,Webcam,Electronics,Karachi,4,9339,37356,5379.78,18-25
+ORD-00408,2025-07-17,Customer_007,Smartphone,Electronics,Hyderabad,4,87166,348664,76855.36,36-45
+ORD-00409,2025-12-10,Customer_018,Webcam,Electronics,Faisalabad,4,11183,44732,11157.12,36-45
+ORD-00410,2024-09-04,Customer_065,USB Drive,Storage,Hyderabad,8,1070,8560,1783.34,26-35
+ORD-00411,2025-04-04,Customer_123,Keyboard,Accessories,Quetta,7,7964,55748,8041.52,46-55
+ORD-00412,2025-01-03,Customer_138,USB Drive,Storage,Quetta,7,2726,19082,1129.49,46-55
+ORD-00413,2024-12-29,Customer_043,Mouse,Accessories,Hyderabad,2,2833,5666,1214.79,36-45
+ORD-00414,2024-12-05,Customer_111,Smartphone,Electronics,Karachi,1,144757,144757,42226.02,26-35
+ORD-00415,2025-06-15,Customer_143,Laptop,Electronics,Quetta,2,123913,247826,26145.71,18-25
+ORD-00416,2025-04-19,Customer_129,Smartphone,Electronics,Lahore,4,156858,627432,90055.25,18-25
+ORD-00417,2025-03-01,Customer_022,Printer,Office,Karachi,1,49638,49638,3779.31,26-35
+ORD-00418,2024-07-30,Customer_134,Keyboard,Accessories,Peshawar,6,4055,24330,3303.2,26-35
+ORD-00419,2025-12-14,Customer_116,Printer,Office,Islamabad,8,24397,195176,31138.67,46-55
+ORD-00420,2024-04-27,Customer_006,Mouse,Accessories,Faisalabad,5,1166,5830,1472.35,18-25
+ORD-00421,2024-09-06,Customer_133,Printer,Office,Lahore,2,28771,57542,16254.5,26-35
+ORD-00422,2025-04-18,Customer_060,Tablet,Electronics,Faisalabad,3,51691,155073,29458.01,36-45
+ORD-00423,2025-03-18,Customer_102,USB Drive,Storage,Karachi,3,1263,3789,796.14,18-25
+ORD-00424,2025-02-02,Customer_002,Smartphone,Electronics,Hyderabad,4,157853,631412,125051.65,36-45
+ORD-00425,2024-03-05,Customer_148,Monitor,Electronics,Karachi,4,43241,172964,41179.51,26-35
+ORD-00426,2025-04-13,Customer_030,Tablet,Electronics,Islamabad,3,53972,161916,21291.34,26-35
+ORD-00427,2025-02-05,Customer_030,Webcam,Electronics,Islamabad,6,13780,82680,12167.17,36-45
+ORD-00428,2025-11-20,Customer_077,Printer,Office,Quetta,8,58459,467672,43555.17,18-25
+ORD-00429,2024-09-01,Customer_079,Smartphone,Electronics,Karachi,2,75113,150226,19273.46,46-55
+ORD-00430,2025-02-01,Customer_108,Keyboard,Accessories,Quetta,6,7180,43080,3676.43,46-55
+ORD-00431,2025-10-12,Customer_138,Keyboard,Accessories,Hyderabad,7,4965,34755,3351.72,18-25
+ORD-00432,2024-07-10,Customer_081,Keyboard,Accessories,Faisalabad,3,5511,16533,2020.48,26-35
+ORD-00433,2025-05-11,Customer_035,Webcam,Electronics,Lahore,1,9882,9882,2845.63,18-25
+ORD-00434,2025-03-01,Customer_114,USB Drive,Storage,Peshawar,8,2175,17400,3848.43,56+
+ORD-00435,2024-08-13,Customer_075,Keyboard,Accessories,Karachi,2,6131,12262,707.7,36-45
+ORD-00436,2025-04-13,Customer_145,Headphones,Accessories,Hyderabad,4,11808,47232,5770.22,18-25
+ORD-00437,2025-07-10,Customer_094,Webcam,Electronics,Quetta,2,13383,26766,2102.51,26-35
+ORD-00438,2025-03-11,Customer_027,Laptop,Electronics,Hyderabad,8,161611,1292888,135281.96,46-55
+ORD-00439,2024-12-22,Customer_023,Monitor,Electronics,Peshawar,5,27112,135560,22019.43,26-35
+ORD-00440,2025-08-25,Customer_090,Mouse,Accessories,Faisalabad,4,2519,10076,2545.96,46-55
+ORD-00441,2024-07-30,Customer_053,Smartphone,Electronics,Faisalabad,7,83511,584577,119275.8,36-45
+ORD-00442,2025-07-05,Customer_044,Laptop,Electronics,Islamabad,6,159767,958602,115292.27,56+
+ORD-00443,2025-06-10,Customer_025,Headphones,Accessories,Lahore,5,12383,61915,7233.89,36-45
+ORD-00444,2024-05-09,Customer_034,USB Drive,Storage,Lahore,1,1635,1635,436.16,56+
+ORD-00445,2025-11-23,Customer_101,Keyboard,Accessories,Peshawar,6,8286,49716,5562.66,46-55
+ORD-00446,2025-04-07,Customer_020,Keyboard,Accessories,Hyderabad,5,6643,33215,5100.37,36-45
+ORD-00447,2025-01-12,Customer_117,Mouse,Accessories,Peshawar,7,3079,21553,4820.89,36-45
+ORD-00448,2025-04-14,Customer_092,Printer,Office,Faisalabad,1,24104,24104,5609.8,36-45
+ORD-00449,2024-08-04,Customer_127,Mouse,Accessories,Islamabad,7,2584,18088,5282.28,46-55
+ORD-00450,2024-05-13,Customer_145,Printer,Office,Faisalabad,5,40135,200675,37491.64,36-45
+ORD-00451,2025-10-03,Customer_118,Webcam,Electronics,Karachi,6,4793,28758,1768.21,46-55
+ORD-00452,2025-03-14,Customer_052,Mouse,Accessories,Hyderabad,3,4415,13245,2173.9,36-45
+ORD-00453,2024-10-07,Customer_024,Keyboard,Accessories,Hyderabad,5,2802,14010,3763.17,26-35
+ORD-00454,2025-10-26,Customer_043,Printer,Office,Karachi,5,23401,117005,16727.15,26-35
+ORD-00455,2024-08-27,Customer_110,USB Drive,Storage,Hyderabad,5,3473,17365,3904.7,26-35
+ORD-00456,2024-03-20,Customer_034,Mouse,Accessories,Quetta,2,808,1616,167.02,36-45
+ORD-00457,2024-12-17,Customer_031,Monitor,Electronics,Faisalabad,8,25608,204864,10656.13,46-55
+ORD-00458,2025-01-27,Customer_023,USB Drive,Storage,Hyderabad,3,2456,7368,498.87,36-45
+ORD-00459,2024-11-02,Customer_036,Mouse,Accessories,Peshawar,2,3366,6732,955.21,36-45
+ORD-00460,2024-01-09,Customer_043,Keyboard,Accessories,Peshawar,3,2060,6180,1128.64,26-35
+ORD-00461,2025-02-25,Customer_114,Printer,Office,Faisalabad,4,59161,236644,56100.53,18-25
+ORD-00462,2024-05-06,Customer_099,Monitor,Electronics,Islamabad,2,31584,63168,5369.49,26-35
+ORD-00463,2025-10-22,Customer_022,USB Drive,Storage,Lahore,6,1072,6432,720.04,26-35
+ORD-00464,2024-01-28,Customer_078,Tablet,Electronics,Lahore,5,81050,405250,115625.85,26-35
+ORD-00465,2025-10-23,Customer_014,Tablet,Electronics,Faisalabad,4,79010,316040,46754.25,36-45
+ORD-00466,2025-05-26,Customer_019,Monitor,Electronics,Quetta,8,50289,402312,31455.13,18-25
+ORD-00467,2025-01-31,Customer_146,Laptop,Electronics,Peshawar,6,212411,1274466,164556.71,26-35
+ORD-00468,2024-03-15,Customer_005,Printer,Office,Quetta,3,48868,146604,42311.86,36-45
+ORD-00469,2024-03-02,Customer_102,Mouse,Accessories,Quetta,1,2947,2947,306.3,36-45
+ORD-00470,2024-03-25,Customer_138,Headphones,Accessories,Quetta,7,9939,69573,15685.42,18-25
+ORD-00471,2024-03-21,Customer_131,Smartphone,Electronics,Lahore,3,112736,338208,23978.7,26-35
+ORD-00472,2025-10-27,Customer_017,Keyboard,Accessories,Islamabad,6,4700,28200,5544.38,36-45
+ORD-00473,2025-03-20,Customer_030,USB Drive,Storage,Peshawar,4,737,2948,327.58,26-35
+ORD-00474,2025-11-04,Customer_045,Smartphone,Electronics,Karachi,1,121078,121078,26215.8,26-35
+ORD-00475,2025-05-23,Customer_089,Laptop,Electronics,Quetta,3,181946,545838,28840.8,26-35
+ORD-00476,2024-10-02,Customer_031,Tablet,Electronics,Faisalabad,5,40942,204710,29266.85,56+
+ORD-00477,2025-06-20,Customer_017,Laptop,Electronics,Islamabad,6,195789,1174734,184822.24,36-45
+ORD-00478,2025-01-03,Customer_015,Smartphone,Electronics,Peshawar,2,170062,340124,55712.12,36-45
+ORD-00479,2024-04-15,Customer_147,Smartphone,Electronics,Hyderabad,3,136387,409161,36549.33,46-55
+ORD-00480,2024-01-13,Customer_063,Mouse,Accessories,Karachi,4,4968,19872,1006.36,46-55
+ORD-00481,2024-07-02,Customer_010,Webcam,Electronics,Quetta,6,10274,61644,17263.81,26-35
+ORD-00482,2024-11-23,Customer_070,USB Drive,Storage,Faisalabad,4,1818,7272,814.94,18-25
+ORD-00483,2024-02-23,Customer_046,Mouse,Accessories,Lahore,6,1778,10668,1872.34,26-35
+ORD-00484,2025-04-21,Customer_073,Tablet,Electronics,Faisalabad,1,56275,56275,3783.46,46-55
+ORD-00485,2024-01-09,Customer_095,Headphones,Accessories,Lahore,6,4415,26490,4987.35,46-55
+ORD-00486,2025-04-20,Customer_095,Headphones,Accessories,Quetta,5,15117,75585,15546.28,56+
+ORD-00487,2024-09-08,Customer_039,Webcam,Electronics,Karachi,4,12954,51816,12442.09,26-35
+ORD-00488,2025-10-13,Customer_003,USB Drive,Storage,Islamabad,1,1454,1454,269.55,36-45
+ORD-00489,2024-11-10,Customer_027,Laptop,Electronics,Lahore,7,201280,1408960,330430.24,36-45
+ORD-00490,2024-03-02,Customer_037,Tablet,Electronics,Hyderabad,4,57513,230052,39800.66,36-45
+ORD-00491,2025-06-16,Customer_106,Headphones,Accessories,Hyderabad,2,3719,7438,2085.01,26-35
+ORD-00492,2025-06-01,Customer_035,Printer,Office,Hyderabad,8,23564,188512,36796.16,26-35
+ORD-00493,2025-03-21,Customer_034,USB Drive,Storage,Lahore,2,2924,5848,1122.55,26-35
+ORD-00494,2025-02-06,Customer_084,Headphones,Accessories,Islamabad,5,16941,84705,10905.96,18-25
+ORD-00495,2024-07-26,Customer_035,Webcam,Electronics,Faisalabad,5,7827,39135,2687.47,26-35
+ORD-00496,2025-04-05,Customer_120,Smartphone,Electronics,Islamabad,2,80739,161478,12339.25,36-45
+ORD-00497,2024-07-31,Customer_116,USB Drive,Storage,Islamabad,2,2695,5390,752.29,26-35
+ORD-00498,2025-12-03,Customer_078,Webcam,Electronics,Faisalabad,5,5964,29820,2165.09,18-25
+ORD-00499,2024-12-01,Customer_038,Smartphone,Electronics,Karachi,1,96366,96366,24956.98,26-35
+ORD-00500,2025-11-24,Customer_077,Monitor,Electronics,Islamabad,6,50968,305808,54545.42,18-25
+ORD-00501,2025-07-23,Customer_141,Keyboard,Accessories,Lahore,1,4812,4812,1268.69,36-45
+ORD-00502,2024-05-23,Customer_032,Mouse,Accessories,Karachi,8,1634,13072,3280.73,18-25
+ORD-00503,2025-02-14,Customer_096,Laptop,Electronics,Hyderabad,4,107133,428532,42653.19,26-35
+ORD-00504,2024-03-07,Customer_051,Mouse,Accessories,Hyderabad,5,1414,7070,392.03,36-45
+ORD-00505,2024-12-05,Customer_032,Webcam,Electronics,Karachi,3,5506,16518,4563.42,18-25
+ORD-00506,2025-03-19,Customer_102,Webcam,Electronics,Peshawar,1,6752,6752,1897.53,36-45
+ORD-00507,2024-12-28,Customer_055,Laptop,Electronics,Lahore,7,179550,1256850,196905.67,18-25
+ORD-00508,2024-02-05,Customer_063,Headphones,Accessories,Hyderabad,5,10307,51535,13958.56,26-35
+ORD-00509,2025-05-05,Customer_016,Headphones,Accessories,Karachi,8,9750,78000,21114.18,18-25
+ORD-00510,2025-10-20,Customer_135,Headphones,Accessories,Lahore,7,5248,36736,5687.05,26-35
+ORD-00511,2025-01-02,Customer_123,Tablet,Electronics,Quetta,1,55067,55067,13517.79,26-35
+ORD-00512,2025-02-01,Customer_070,Webcam,Electronics,Lahore,6,13267,79602,13977.98,26-35
+ORD-00513,2024-10-14,Customer_015,Laptop,Electronics,Faisalabad,6,168265,1009590,105759.65,46-55
+ORD-00514,2024-06-12,Customer_026,Webcam,Electronics,Lahore,6,13568,81408,24414.38,26-35
+ORD-00515,2024-02-27,Customer_057,Monitor,Electronics,Quetta,5,59975,299875,76189.63,46-55
+ORD-00516,2025-08-29,Customer_082,USB Drive,Storage,Faisalabad,6,1211,7266,683.19,46-55
+ORD-00517,2025-07-31,Customer_037,Printer,Office,Quetta,1,41047,41047,11775.96,26-35
+ORD-00518,2025-05-17,Customer_010,Monitor,Electronics,Karachi,8,60528,484224,61623.93,18-25
+ORD-00519,2025-06-23,Customer_123,Laptop,Electronics,Karachi,4,168861,675444,70720.5,18-25
+ORD-00520,2024-06-30,Customer_083,Printer,Office,Karachi,4,26551,106204,14357.69,36-45
+ORD-00521,2024-05-25,Customer_029,Laptop,Electronics,Faisalabad,3,166888,500664,113237.22,56+
+ORD-00522,2025-11-09,Customer_102,Tablet,Electronics,Quetta,6,34753,208518,29901.0,26-35
+ORD-00523,2024-06-10,Customer_112,Mouse,Accessories,Faisalabad,6,3272,19632,2564.94,36-45
+ORD-00524,2025-07-29,Customer_092,Webcam,Electronics,Lahore,6,6854,41124,9326.75,46-55
+ORD-00525,2025-12-06,Customer_076,Smartphone,Electronics,Lahore,3,139191,417573,52908.92,36-45
+ORD-00526,2025-02-04,Customer_146,Keyboard,Accessories,Karachi,1,7250,7250,2082.02,46-55
+ORD-00527,2024-08-14,Customer_145,Keyboard,Accessories,Karachi,6,8125,48750,14229.29,56+
+ORD-00528,2024-08-31,Customer_089,Webcam,Electronics,Islamabad,3,9425,28275,6682.4,18-25
+ORD-00529,2025-10-16,Customer_086,Keyboard,Accessories,Peshawar,2,8231,16462,3740.85,18-25
+ORD-00530,2024-03-10,Customer_090,Laptop,Electronics,Islamabad,5,117483,587415,66016.76,18-25
+ORD-00531,2025-03-05,Customer_043,Mouse,Accessories,Peshawar,1,1194,1194,174.9,18-25
+ORD-00532,2024-04-13,Customer_123,Webcam,Electronics,Faisalabad,7,9754,68278,12734.26,36-45
+ORD-00533,2024-02-04,Customer_076,Smartphone,Electronics,Karachi,4,82639,330556,53821.74,36-45
+ORD-00534,2024-06-23,Customer_097,Printer,Office,Lahore,5,24863,124315,8521.81,26-35
+ORD-00535,2025-09-20,Customer_124,Mouse,Accessories,Hyderabad,2,3568,7136,1416.55,36-45
+ORD-00536,2025-09-13,Customer_112,Laptop,Electronics,Lahore,7,213527,1494689,318979.78,46-55
+ORD-00537,2024-07-13,Customer_105,Laptop,Electronics,Hyderabad,2,133397,266794,27049.61,18-25
+ORD-00538,2024-08-31,Customer_025,Tablet,Electronics,Karachi,5,73292,366460,44114.74,36-45
+ORD-00539,2024-01-04,Customer_110,USB Drive,Storage,Karachi,8,1129,9032,574.67,36-45
+ORD-00540,2024-07-30,Customer_044,Headphones,Accessories,Hyderabad,8,6271,50168,3724.81,18-25
+ORD-00541,2024-11-11,Customer_102,Headphones,Accessories,Peshawar,2,10758,21516,5614.43,46-55
+ORD-00542,2025-01-31,Customer_048,Webcam,Electronics,Islamabad,5,5493,27465,5780.47,56+
+ORD-00543,2024-09-26,Customer_113,USB Drive,Storage,Peshawar,6,1264,7584,1224.39,18-25
+ORD-00544,2024-03-04,Customer_039,Headphones,Accessories,Faisalabad,4,16714,66856,7831.55,18-25
+ORD-00545,2025-02-27,Customer_059,Mouse,Accessories,Quetta,2,3616,7232,1822.79,26-35
+ORD-00546,2025-07-02,Customer_122,Laptop,Electronics,Quetta,7,197270,1380890,249451.66,36-45
+ORD-00547,2024-02-05,Customer_129,Monitor,Electronics,Quetta,8,44585,356680,24874.42,56+
+ORD-00548,2025-04-04,Customer_045,Tablet,Electronics,Lahore,3,37882,113646,32652.05,26-35
+ORD-00549,2024-03-21,Customer_112,Monitor,Electronics,Lahore,4,33269,133076,8073.58,36-45
+ORD-00550,2024-03-09,Customer_023,Keyboard,Accessories,Peshawar,5,4119,20595,5719.25,18-25
+ORD-00551,2024-10-09,Customer_134,Tablet,Electronics,Peshawar,7,66179,463253,60932.46,36-45
+ORD-00552,2024-05-31,Customer_146,Laptop,Electronics,Quetta,7,104748,733236,112632.82,36-45
+ORD-00553,2024-04-13,Customer_074,Smartphone,Electronics,Faisalabad,2,67691,135382,25813.41,18-25
+ORD-00554,2025-01-27,Customer_125,Tablet,Electronics,Quetta,6,87533,525198,80209.56,46-55
+ORD-00555,2025-02-16,Customer_037,Smartphone,Electronics,Quetta,8,49821,398568,37086.73,46-55
+ORD-00556,2024-12-05,Customer_061,Smartphone,Electronics,Karachi,7,50166,351162,52304.94,36-45
+ORD-00557,2024-11-06,Customer_080,Webcam,Electronics,Islamabad,5,10102,50510,2780.99,18-25
+ORD-00558,2025-03-29,Customer_083,Webcam,Electronics,Islamabad,2,7734,15468,1293.07,56+
+ORD-00559,2025-02-20,Customer_125,USB Drive,Storage,Faisalabad,2,1269,2538,407.17,46-55
+ORD-00560,2024-06-11,Customer_017,Tablet,Electronics,Islamabad,6,83806,502836,32207.38,26-35
+ORD-00561,2025-06-20,Customer_146,Tablet,Electronics,Karachi,7,38889,272223,66729.78,26-35
+ORD-00562,2024-02-29,Customer_064,Keyboard,Accessories,Karachi,4,8669,34676,8954.47,26-35
+ORD-00563,2024-10-07,Customer_095,Webcam,Electronics,Faisalabad,1,9904,9904,2239.87,36-45
+ORD-00564,2025-11-28,Customer_008,Webcam,Electronics,Lahore,7,14410,100870,28321.11,26-35
+ORD-00565,2025-04-30,Customer_142,Printer,Office,Islamabad,8,56931,455448,73566.63,46-55
+ORD-00566,2025-12-06,Customer_024,Printer,Office,Islamabad,3,34951,104853,24875.36,46-55
+ORD-00567,2025-08-08,Customer_055,Laptop,Electronics,Faisalabad,7,96507,675549,61290.43,18-25
+ORD-00568,2025-10-29,Customer_105,Monitor,Electronics,Quetta,4,69413,277652,28232.42,56+
+ORD-00569,2025-10-24,Customer_045,Laptop,Electronics,Quetta,1,152140,152140,42276.49,36-45
+ORD-00570,2024-11-08,Customer_071,Laptop,Electronics,Peshawar,4,123081,492324,99491.77,46-55
+ORD-00571,2025-04-22,Customer_078,USB Drive,Storage,Hyderabad,6,2380,14280,1613.64,36-45
+ORD-00572,2025-06-07,Customer_096,Tablet,Electronics,Quetta,7,68304,478128,36135.97,26-35
+ORD-00573,2025-05-08,Customer_017,Smartphone,Electronics,Islamabad,5,118243,591215,130719.58,36-45
+ORD-00574,2025-11-02,Customer_077,Headphones,Accessories,Lahore,6,17114,102684,12242.11,56+
+ORD-00575,2025-09-06,Customer_104,Keyboard,Accessories,Hyderabad,4,8870,35480,2277.59,26-35
+ORD-00576,2024-10-29,Customer_067,Printer,Office,Peshawar,3,19668,59004,12618.01,46-55
+ORD-00577,2025-08-08,Customer_049,USB Drive,Storage,Islamabad,7,644,4508,882.47,36-45
+ORD-00578,2024-11-03,Customer_044,Monitor,Electronics,Faisalabad,8,69031,552248,77107.23,26-35
+ORD-00579,2024-05-11,Customer_067,Tablet,Electronics,Hyderabad,3,49253,147759,10993.38,26-35
+ORD-00580,2025-11-01,Customer_023,Tablet,Electronics,Lahore,3,74545,223635,61476.77,36-45
+ORD-00581,2024-12-05,Customer_096,Printer,Office,Islamabad,4,38125,152500,23655.52,26-35
+ORD-00582,2025-04-26,Customer_014,Smartphone,Electronics,Faisalabad,5,161572,807860,212308.41,46-55
+ORD-00583,2025-05-27,Customer_031,Smartphone,Electronics,Faisalabad,2,163789,327578,89218.0,46-55
+ORD-00584,2024-06-03,Customer_036,USB Drive,Storage,Lahore,5,2192,10960,696.13,18-25
+ORD-00585,2025-04-13,Customer_037,Printer,Office,Islamabad,7,55316,387212,105790.69,46-55
+ORD-00586,2024-06-30,Customer_081,Keyboard,Accessories,Hyderabad,2,5494,10988,1463.13,26-35
+ORD-00587,2024-06-21,Customer_148,Laptop,Electronics,Faisalabad,1,149251,149251,17668.63,26-35
+ORD-00588,2024-03-31,Customer_034,Keyboard,Accessories,Quetta,8,7932,63456,15286.06,36-45
+ORD-00589,2025-05-03,Customer_099,USB Drive,Storage,Karachi,7,2152,15064,2368.91,26-35
+ORD-00590,2024-01-15,Customer_083,Laptop,Electronics,Faisalabad,4,185768,743072,106463.9,18-25
+ORD-00591,2025-10-03,Customer_064,Tablet,Electronics,Lahore,4,31174,124696,27331.75,46-55
+ORD-00592,2025-05-30,Customer_079,Printer,Office,Lahore,5,26449,132245,10007.91,18-25
+ORD-00593,2025-04-11,Customer_134,Mouse,Accessories,Quetta,1,3242,3242,930.83,26-35
+ORD-00594,2024-05-17,Customer_088,Tablet,Electronics,Peshawar,6,58420,350520,95339.17,46-55
+ORD-00595,2025-02-17,Customer_005,Printer,Office,Lahore,4,28805,115220,33070.57,26-35
+ORD-00596,2025-08-26,Customer_130,Monitor,Electronics,Lahore,3,38840,116520,27209.65,46-55
+ORD-00597,2025-10-17,Customer_066,Mouse,Accessories,Faisalabad,6,1106,6636,954.24,36-45
+ORD-00598,2025-11-08,Customer_028,Tablet,Electronics,Hyderabad,1,68923,68923,20585.24,26-35
+ORD-00599,2025-03-30,Customer_098,Laptop,Electronics,Karachi,1,180406,180406,14242.59,18-25
+ORD-00600,2024-07-29,Customer_003,Tablet,Electronics,Islamabad,5,61090,305450,68868.91,56+
+ORD-00601,2025-09-29,Customer_036,USB Drive,Storage,Peshawar,2,3213,6426,1157.18,18-25
+ORD-00602,2024-04-18,Customer_128,Mouse,Accessories,Lahore,2,3115,6230,489.07,36-45
+ORD-00603,2024-07-25,Customer_092,Smartphone,Electronics,Hyderabad,4,108942,435768,112373.54,26-35
+ORD-00604,2025-05-23,Customer_054,USB Drive,Storage,Hyderabad,5,1156,5780,345.94,46-55
+ORD-00605,2025-11-18,Customer_023,Webcam,Electronics,Karachi,6,7842,47052,2384.81,36-45
+ORD-00606,2025-06-07,Customer_020,Smartphone,Electronics,Hyderabad,8,79097,632776,181835.46,36-45
+ORD-00607,2024-10-30,Customer_068,Mouse,Accessories,Peshawar,5,2693,13465,2210.79,26-35
+ORD-00608,2024-02-10,Customer_075,Laptop,Electronics,Islamabad,2,196584,393168,36830.19,46-55
+ORD-00609,2024-02-16,Customer_003,Printer,Office,Faisalabad,7,25595,179165,13213.35,18-25
+ORD-00610,2025-03-24,Customer_069,Keyboard,Accessories,Hyderabad,3,4192,12576,1752.87,26-35
+ORD-00611,2025-02-14,Customer_103,Mouse,Accessories,Peshawar,6,3607,21642,2071.51,36-45
+ORD-00612,2025-03-07,Customer_043,Headphones,Accessories,Karachi,7,14303,100121,26298.57,26-35
+ORD-00613,2025-03-02,Customer_124,Keyboard,Accessories,Faisalabad,1,8416,8416,756.17,36-45
+ORD-00614,2025-01-02,Customer_008,Smartphone,Electronics,Faisalabad,8,87516,700128,142007.52,26-35
+ORD-00615,2025-02-25,Customer_113,Keyboard,Accessories,Karachi,8,5498,43984,3441.06,36-45
+ORD-00616,2025-11-25,Customer_135,Mouse,Accessories,Faisalabad,5,3374,16870,895.63,26-35
+ORD-00617,2025-12-05,Customer_025,Smartphone,Electronics,Peshawar,4,128683,514732,92535.9,36-45
+ORD-00618,2025-10-18,Customer_099,Monitor,Electronics,Lahore,8,47659,381272,82327.17,26-35
+ORD-00619,2024-06-09,Customer_130,Tablet,Electronics,Faisalabad,1,30763,30763,6486.37,36-45
+ORD-00620,2025-05-18,Customer_083,Webcam,Electronics,Lahore,8,6709,53672,3688.14,26-35
+ORD-00621,2025-07-17,Customer_097,Printer,Office,Peshawar,5,21299,106495,18821.11,26-35
+ORD-00622,2025-08-09,Customer_115,Monitor,Electronics,Karachi,2,55087,110174,17743.22,18-25
+ORD-00623,2025-05-24,Customer_005,Webcam,Electronics,Karachi,8,9178,73424,5850.18,18-25
+ORD-00624,2024-01-01,Customer_024,USB Drive,Storage,Faisalabad,7,646,4522,855.94,18-25
+ORD-00625,2025-11-01,Customer_117,Smartphone,Electronics,Islamabad,5,173257,866285,165099.32,36-45
+ORD-00626,2024-12-05,Customer_144,Printer,Office,Faisalabad,1,32609,32609,8513.54,46-55
+ORD-00627,2024-04-26,Customer_025,Smartphone,Electronics,Faisalabad,8,135235,1081880,247727.12,18-25
+ORD-00628,2025-10-10,Customer_075,Monitor,Electronics,Quetta,1,47371,47371,6574.37,26-35
+ORD-00629,2024-06-17,Customer_127,Tablet,Electronics,Lahore,6,76012,456072,34926.25,26-35
+ORD-00630,2024-07-11,Customer_031,USB Drive,Storage,Faisalabad,2,1541,3082,624.76,36-45
+ORD-00631,2024-07-14,Customer_087,USB Drive,Storage,Karachi,4,2372,9488,2430.24,56+
+ORD-00632,2025-08-25,Customer_032,USB Drive,Storage,Faisalabad,1,3093,3093,802.22,36-45
+ORD-00633,2025-05-31,Customer_035,Webcam,Electronics,Peshawar,8,14788,118304,23344.81,26-35
+ORD-00634,2025-08-22,Customer_124,Laptop,Electronics,Quetta,1,162512,162512,46125.3,18-25
+ORD-00635,2024-04-16,Customer_100,Keyboard,Accessories,Hyderabad,3,7484,22452,5698.57,18-25
+ORD-00636,2025-03-04,Customer_064,Smartphone,Electronics,Islamabad,6,172149,1032894,279240.46,26-35
+ORD-00637,2024-05-16,Customer_036,USB Drive,Storage,Peshawar,6,1704,10224,1668.67,18-25
+ORD-00638,2025-07-20,Customer_056,Smartphone,Electronics,Lahore,5,122289,611445,139390.25,18-25
+ORD-00639,2025-11-19,Customer_034,Monitor,Electronics,Hyderabad,5,69997,349985,47711.14,36-45
+ORD-00640,2024-12-26,Customer_144,Keyboard,Accessories,Peshawar,6,7319,43914,3462.68,26-35
+ORD-00641,2025-03-08,Customer_004,Smartphone,Electronics,Quetta,7,179959,1259713,153032.45,56+
+ORD-00642,2025-11-17,Customer_015,Mouse,Accessories,Lahore,1,3920,3920,338.42,36-45
+ORD-00643,2024-05-29,Customer_016,Headphones,Accessories,Hyderabad,3,7695,23085,5098.27,36-45
+ORD-00644,2025-01-02,Customer_116,Headphones,Accessories,Karachi,4,15346,61384,11374.03,18-25
+ORD-00645,2025-12-13,Customer_074,Smartphone,Electronics,Hyderabad,4,141944,567776,62114.05,46-55
+ORD-00646,2025-12-02,Customer_081,Laptop,Electronics,Quetta,7,140797,985579,151918.68,26-35
+ORD-00647,2025-09-27,Customer_114,Laptop,Electronics,Faisalabad,1,187474,187474,21153.68,46-55
+ORD-00648,2025-09-09,Customer_051,Monitor,Electronics,Faisalabad,6,74486,446916,88085.51,36-45
+ORD-00649,2025-11-30,Customer_020,Monitor,Electronics,Lahore,5,54413,272065,25671.09,26-35
+ORD-00650,2024-10-12,Customer_143,Keyboard,Accessories,Islamabad,2,4590,9180,552.26,26-35
+ORD-00651,2024-01-06,Customer_085,Keyboard,Accessories,Peshawar,3,6284,18852,4929.86,18-25
+ORD-00652,2025-09-03,Customer_014,Keyboard,Accessories,Faisalabad,1,2759,2759,778.47,18-25
+ORD-00653,2025-07-17,Customer_092,Smartphone,Electronics,Karachi,5,168594,842970,208615.73,56+
+ORD-00654,2025-06-01,Customer_041,Printer,Office,Peshawar,4,30050,120200,21654.22,26-35
+ORD-00655,2024-08-06,Customer_085,Tablet,Electronics,Islamabad,7,36025,252175,34636.42,46-55
+ORD-00656,2025-09-25,Customer_136,Printer,Office,Peshawar,5,32316,161580,46466.7,26-35
+ORD-00657,2025-04-01,Customer_062,Tablet,Electronics,Hyderabad,1,37518,37518,8150.21,18-25
+ORD-00658,2024-11-24,Customer_098,Smartphone,Electronics,Faisalabad,4,50453,201812,44527.36,36-45
+ORD-00659,2024-10-16,Customer_007,Mouse,Accessories,Quetta,7,2901,20307,3758.0,18-25
+ORD-00660,2025-10-29,Customer_050,Printer,Office,Islamabad,8,49903,399224,24337.86,18-25
+ORD-00661,2025-07-04,Customer_137,Tablet,Electronics,Karachi,2,36288,72576,6666.01,36-45
+ORD-00662,2025-03-10,Customer_027,Mouse,Accessories,Lahore,4,2546,10184,2711.36,26-35
+ORD-00663,2024-03-14,Customer_040,Tablet,Electronics,Karachi,7,72373,506611,128774.73,56+
+ORD-00664,2024-02-25,Customer_046,Webcam,Electronics,Faisalabad,6,4620,27720,1992.52,18-25
+ORD-00665,2024-09-21,Customer_105,Headphones,Accessories,Peshawar,2,12420,24840,6344.26,46-55
+ORD-00666,2025-02-02,Customer_031,Webcam,Electronics,Quetta,7,11094,77658,10025.73,36-45
+ORD-00667,2024-02-16,Customer_019,Laptop,Electronics,Islamabad,2,189085,378170,89432.58,46-55
+ORD-00668,2024-11-04,Customer_023,Tablet,Electronics,Islamabad,2,48994,97988,24175.89,26-35
+ORD-00669,2024-02-01,Customer_122,Webcam,Electronics,Lahore,7,10473,73311,18733.2,36-45
+ORD-00670,2025-07-12,Customer_076,Tablet,Electronics,Hyderabad,4,38937,155748,36863.76,26-35
+ORD-00671,2025-10-25,Customer_096,Keyboard,Accessories,Karachi,5,7048,35240,9576.28,26-35
+ORD-00672,2025-08-09,Customer_101,Tablet,Electronics,Quetta,3,38076,114228,6904.32,46-55
+ORD-00673,2024-12-18,Customer_055,Tablet,Electronics,Peshawar,2,49968,99936,10244.76,56+
+ORD-00674,2025-09-23,Customer_065,Tablet,Electronics,Lahore,3,40548,121644,11677.6,26-35
+ORD-00675,2025-07-16,Customer_119,Mouse,Accessories,Hyderabad,3,1245,3735,981.73,36-45
+ORD-00676,2024-09-13,Customer_026,Tablet,Electronics,Lahore,2,49048,98096,21377.21,36-45
+ORD-00677,2025-11-18,Customer_061,Smartphone,Electronics,Karachi,8,126730,1013840,141212.29,36-45
+ORD-00678,2025-05-12,Customer_116,Headphones,Accessories,Islamabad,2,17747,35494,3491.71,56+
+ORD-00679,2025-01-08,Customer_081,Smartphone,Electronics,Peshawar,5,79949,399745,76506.4,26-35
+ORD-00680,2024-08-14,Customer_112,Keyboard,Accessories,Islamabad,1,4065,4065,453.43,26-35
+ORD-00681,2025-04-18,Customer_115,Printer,Office,Islamabad,3,39729,119187,32117.49,36-45
+ORD-00682,2025-10-23,Customer_021,Headphones,Accessories,Faisalabad,8,12038,96304,7435.45,18-25
+ORD-00683,2024-09-26,Customer_020,Headphones,Accessories,Hyderabad,3,17603,52809,9751.42,18-25
+ORD-00684,2025-08-18,Customer_149,Mouse,Accessories,Peshawar,1,4954,4954,1029.97,18-25
+ORD-00685,2025-07-10,Customer_139,Smartphone,Electronics,Peshawar,4,49609,198436,37285.83,18-25
+ORD-00686,2025-08-26,Customer_075,Keyboard,Accessories,Lahore,6,4715,28290,2993.84,26-35
+ORD-00687,2024-01-11,Customer_062,Webcam,Electronics,Faisalabad,2,10500,21000,2960.29,36-45
+ORD-00688,2024-06-12,Customer_046,Smartphone,Electronics,Quetta,3,174777,524331,44616.73,26-35
+ORD-00689,2024-02-11,Customer_057,Smartphone,Electronics,Faisalabad,3,166747,500241,142465.54,26-35
+ORD-00690,2024-08-27,Customer_011,Webcam,Electronics,Hyderabad,4,5029,20116,2335.25,36-45
+ORD-00691,2025-04-10,Customer_012,Monitor,Electronics,Karachi,6,50434,302604,50661.53,36-45
+ORD-00692,2024-10-07,Customer_068,Printer,Office,Quetta,2,52168,104336,21742.76,26-35
+ORD-00693,2025-01-09,Customer_020,Tablet,Electronics,Quetta,3,54684,164052,35011.79,36-45
+ORD-00694,2025-02-19,Customer_091,Headphones,Accessories,Faisalabad,7,17864,125048,13220.68,56+
+ORD-00695,2024-01-07,Customer_129,Printer,Office,Lahore,8,49595,396760,107836.59,46-55
+ORD-00696,2025-10-20,Customer_072,Webcam,Electronics,Lahore,3,7768,23304,1614.32,36-45
+ORD-00697,2024-05-01,Customer_059,Keyboard,Accessories,Peshawar,3,2789,8367,1176.03,36-45
+ORD-00698,2025-05-05,Customer_054,Printer,Office,Quetta,2,49556,99112,21686.43,56+
+ORD-00699,2024-05-10,Customer_147,Keyboard,Accessories,Quetta,7,1683,11781,1306.72,26-35
+ORD-00700,2025-08-09,Customer_038,Keyboard,Accessories,Karachi,3,6657,19971,3558.05,36-45
+ORD-00701,2025-02-19,Customer_145,Keyboard,Accessories,Hyderabad,5,2974,14870,2664.11,36-45
+ORD-00702,2025-04-04,Customer_121,Laptop,Electronics,Faisalabad,5,214158,1070790,76494.16,56+
+ORD-00703,2025-09-07,Customer_037,Webcam,Electronics,Faisalabad,3,7594,22782,5868.44,46-55
+ORD-00704,2025-12-03,Customer_088,Smartphone,Electronics,Peshawar,3,173904,521712,60586.51,18-25
+ORD-00705,2024-05-15,Customer_028,Smartphone,Electronics,Karachi,2,100244,200488,28981.11,18-25
+ORD-00706,2024-06-30,Customer_122,Monitor,Electronics,Quetta,7,34801,243607,49057.03,26-35
+ORD-00707,2024-04-30,Customer_024,Smartphone,Electronics,Peshawar,1,179311,179311,31528.67,36-45
+ORD-00708,2025-11-25,Customer_111,Keyboard,Accessories,Quetta,1,8847,8847,2516.39,36-45
+ORD-00709,2025-03-15,Customer_059,USB Drive,Storage,Faisalabad,6,677,4062,911.56,26-35
+ORD-00710,2025-12-14,Customer_148,Webcam,Electronics,Karachi,7,9742,68194,13452.09,18-25
+ORD-00711,2024-08-26,Customer_022,USB Drive,Storage,Islamabad,3,1542,4626,783.11,36-45
+ORD-00712,2025-12-27,Customer_002,Smartphone,Electronics,Quetta,7,107582,753074,73240.4,36-45
+ORD-00713,2025-11-01,Customer_053,Tablet,Electronics,Hyderabad,2,64063,128126,6636.74,56+
+ORD-00714,2025-03-12,Customer_150,Printer,Office,Islamabad,7,41741,292187,22394.91,36-45
+ORD-00715,2024-10-09,Customer_102,Headphones,Accessories,Faisalabad,7,12251,85757,12126.99,26-35
+ORD-00716,2025-05-09,Customer_046,Monitor,Electronics,Islamabad,7,61182,428274,105332.75,18-25
+ORD-00717,2025-08-14,Customer_089,Tablet,Electronics,Faisalabad,8,46631,373048,110842.66,18-25
+ORD-00718,2024-08-23,Customer_115,USB Drive,Storage,Faisalabad,3,3200,9600,765.81,26-35
+ORD-00719,2024-12-12,Customer_141,Keyboard,Accessories,Quetta,2,3256,6512,1153.18,26-35
+ORD-00720,2024-01-06,Customer_024,Laptop,Electronics,Faisalabad,3,141000,423000,123153.3,26-35
+ORD-00721,2024-03-06,Customer_068,Keyboard,Accessories,Lahore,8,6417,51336,8154.43,18-25
+ORD-00722,2025-01-28,Customer_103,Printer,Office,Quetta,2,57913,115826,6884.56,56+
+ORD-00723,2024-02-28,Customer_045,Tablet,Electronics,Hyderabad,5,76635,383175,111458.88,46-55
+ORD-00724,2025-11-03,Customer_133,Webcam,Electronics,Islamabad,8,4175,33400,3354.26,36-45
+ORD-00725,2025-12-16,Customer_060,Monitor,Electronics,Quetta,1,64289,64289,11420.1,56+
+ORD-00726,2024-01-01,Customer_041,Keyboard,Accessories,Karachi,1,4446,4446,488.23,56+
+ORD-00727,2025-02-19,Customer_052,Headphones,Accessories,Quetta,7,8785,61495,13369.97,36-45
+ORD-00728,2024-10-18,Customer_144,Laptop,Electronics,Quetta,2,210478,420956,30536.76,26-35
+ORD-00729,2024-07-18,Customer_117,Printer,Office,Peshawar,6,36121,216726,23097.33,18-25
+ORD-00730,2025-06-02,Customer_028,Smartphone,Electronics,Quetta,1,108447,108447,10167.85,46-55
+ORD-00731,2025-06-09,Customer_066,Mouse,Accessories,Quetta,5,3585,17925,5140.06,26-35
+ORD-00732,2025-07-30,Customer_124,Smartphone,Electronics,Faisalabad,5,156069,780345,227481.39,36-45
+ORD-00733,2025-08-23,Customer_008,Monitor,Electronics,Peshawar,6,55071,330426,72825.45,56+
+ORD-00734,2024-08-13,Customer_059,Mouse,Accessories,Faisalabad,5,1353,6765,985.45,18-25
+ORD-00735,2024-01-10,Customer_068,Printer,Office,Lahore,7,41140,287980,51584.72,36-45
+ORD-00736,2024-12-16,Customer_020,Headphones,Accessories,Quetta,2,9536,19072,4165.79,36-45
+ORD-00737,2025-08-10,Customer_069,Keyboard,Accessories,Lahore,8,4071,32568,4506.91,26-35
+ORD-00738,2024-09-04,Customer_068,Monitor,Electronics,Lahore,8,73307,586456,58596.71,18-25
+ORD-00739,2024-12-30,Customer_040,Monitor,Electronics,Faisalabad,4,41364,165456,42866.95,26-35
+ORD-00740,2025-11-10,Customer_127,Mouse,Accessories,Quetta,2,1442,2884,631.46,26-35
+ORD-00741,2025-09-27,Customer_081,Laptop,Electronics,Peshawar,1,201150,201150,34310.76,36-45
+ORD-00742,2025-06-07,Customer_072,Smartphone,Electronics,Peshawar,5,168661,843305,80719.44,46-55
+ORD-00743,2025-03-09,Customer_123,Monitor,Electronics,Quetta,3,28548,85644,15538.72,26-35
+ORD-00744,2024-06-27,Customer_118,Laptop,Electronics,Karachi,6,141605,849630,225236.94,36-45
+ORD-00745,2024-01-13,Customer_054,Tablet,Electronics,Peshawar,8,50686,405488,90141.05,26-35
+ORD-00746,2024-09-22,Customer_048,Smartphone,Electronics,Quetta,2,125311,250622,35187.47,56+
+ORD-00747,2025-09-19,Customer_088,Headphones,Accessories,Islamabad,4,7413,29652,4976.68,46-55
+ORD-00748,2025-12-18,Customer_096,Keyboard,Accessories,Islamabad,8,4972,39776,4082.34,36-45
+ORD-00749,2024-05-14,Customer_148,USB Drive,Storage,Hyderabad,5,2346,11730,1114.03,26-35
+ORD-00750,2024-08-29,Customer_143,Monitor,Electronics,Peshawar,2,72239,144478,16974.33,26-35
+ORD-00751,2024-06-02,Customer_122,USB Drive,Storage,Faisalabad,4,1097,4388,1097.04,26-35
+ORD-00752,2025-10-07,Customer_133,Laptop,Electronics,Quetta,3,145249,435747,76211.91,56+
+ORD-00753,2025-08-04,Customer_013,Printer,Office,Peshawar,8,37663,301304,33970.07,26-35
+ORD-00754,2024-09-17,Customer_122,Mouse,Accessories,Faisalabad,3,1291,3873,402.28,36-45
+ORD-00755,2025-01-03,Customer_144,Mouse,Accessories,Quetta,8,3541,28328,3256.08,56+
+ORD-00756,2024-12-25,Customer_051,Headphones,Accessories,Quetta,6,3324,19944,3050.24,36-45
+ORD-00757,2025-11-20,Customer_131,Smartphone,Electronics,Peshawar,3,114608,343824,47714.95,36-45
+ORD-00758,2025-04-19,Customer_038,Webcam,Electronics,Faisalabad,2,10243,20486,4167.18,26-35
+ORD-00759,2025-08-08,Customer_104,Keyboard,Accessories,Faisalabad,6,4955,29730,6178.44,18-25
+ORD-00760,2024-11-17,Customer_082,Mouse,Accessories,Hyderabad,2,2127,4254,578.15,26-35
+ORD-00761,2024-10-04,Customer_114,Headphones,Accessories,Faisalabad,5,12918,64590,13638.89,46-55
+ORD-00762,2024-01-24,Customer_033,Printer,Office,Hyderabad,8,45131,361048,33154.87,36-45
+ORD-00763,2024-03-22,Customer_054,Monitor,Electronics,Lahore,5,73750,368750,83033.0,46-55
+ORD-00764,2025-04-29,Customer_141,USB Drive,Storage,Karachi,2,891,1782,117.52,26-35
+ORD-00765,2024-03-26,Customer_027,Laptop,Electronics,Islamabad,7,158679,1110753,267968.15,36-45
+ORD-00766,2025-02-03,Customer_080,Smartphone,Electronics,Lahore,3,62101,186303,39814.47,56+
+ORD-00767,2024-05-14,Customer_135,Monitor,Electronics,Faisalabad,5,54042,270210,55830.84,26-35
+ORD-00768,2024-11-29,Customer_122,Keyboard,Accessories,Peshawar,1,1787,1787,385.79,36-45
+ORD-00769,2025-12-15,Customer_139,Tablet,Electronics,Lahore,5,65949,329745,53158.6,18-25
+ORD-00770,2025-10-16,Customer_137,Smartphone,Electronics,Islamabad,8,154026,1232208,222863.24,56+
+ORD-00771,2024-04-01,Customer_114,Printer,Office,Islamabad,8,53367,426936,45589.13,36-45
+ORD-00772,2024-01-11,Customer_001,Printer,Office,Quetta,7,35026,245182,21803.88,26-35
+ORD-00773,2024-01-09,Customer_126,Keyboard,Accessories,Faisalabad,6,3849,23094,3863.61,18-25
+ORD-00774,2024-10-26,Customer_060,Webcam,Electronics,Faisalabad,5,4149,20745,5009.24,36-45
+ORD-00775,2025-07-28,Customer_112,Laptop,Electronics,Peshawar,6,114716,688296,105263.84,36-45
+ORD-00776,2025-02-03,Customer_097,Monitor,Electronics,Lahore,3,71854,215562,50501.75,18-25
+ORD-00777,2025-06-13,Customer_070,Headphones,Accessories,Islamabad,2,9917,19834,4092.36,56+
+ORD-00778,2024-03-11,Customer_047,Tablet,Electronics,Lahore,5,57060,285300,27674.14,56+
+ORD-00779,2025-04-08,Customer_070,Headphones,Accessories,Hyderabad,2,13434,26868,4401.94,26-35
+ORD-00780,2024-06-04,Customer_013,Smartphone,Electronics,Quetta,8,89227,713816,92910.95,18-25
+ORD-00781,2024-10-02,Customer_033,Laptop,Electronics,Hyderabad,3,217445,652335,49295.89,46-55
+ORD-00782,2024-01-16,Customer_127,Webcam,Electronics,Lahore,1,7814,7814,566.9,26-35
+ORD-00783,2025-05-25,Customer_096,Printer,Office,Peshawar,7,38419,268933,66273.52,36-45
+ORD-00784,2024-05-29,Customer_015,Laptop,Electronics,Islamabad,6,100515,603090,157338.08,36-45
+ORD-00785,2024-07-15,Customer_065,USB Drive,Storage,Faisalabad,2,2724,5448,912.74,26-35
+ORD-00786,2024-09-11,Customer_099,USB Drive,Storage,Faisalabad,1,999,999,293.36,46-55
+ORD-00787,2024-04-06,Customer_134,Webcam,Electronics,Hyderabad,4,4549,18196,1815.87,56+
+ORD-00788,2024-11-15,Customer_083,Monitor,Electronics,Lahore,8,50501,404008,89027.44,26-35
+ORD-00789,2024-11-01,Customer_051,Laptop,Electronics,Islamabad,2,123202,246404,41964.42,36-45
+ORD-00790,2025-10-10,Customer_112,Laptop,Electronics,Islamabad,4,217568,870272,68083.22,26-35
+ORD-00791,2024-05-02,Customer_102,Laptop,Electronics,Faisalabad,3,194122,582366,69316.12,56+
+ORD-00792,2025-12-08,Customer_122,Monitor,Electronics,Hyderabad,1,27752,27752,5419.11,36-45
+ORD-00793,2024-09-11,Customer_041,Smartphone,Electronics,Peshawar,3,137359,412077,100010.78,46-55
+ORD-00794,2025-10-22,Customer_040,Mouse,Accessories,Hyderabad,6,1291,7746,503.05,46-55
+ORD-00795,2024-11-20,Customer_143,Tablet,Electronics,Faisalabad,2,38246,76492,13153.62,26-35
+ORD-00796,2025-01-21,Customer_092,Printer,Office,Hyderabad,8,30646,245168,13567.16,46-55
+ORD-00797,2025-12-24,Customer_113,Keyboard,Accessories,Quetta,5,8861,44305,2652.63,26-35
+ORD-00798,2025-07-10,Customer_090,Headphones,Accessories,Islamabad,8,6109,48872,9367.56,56+
+ORD-00799,2025-07-21,Customer_042,Webcam,Electronics,Karachi,5,13808,69040,19235.82,36-45
+ORD-00800,2024-09-26,Customer_139,Tablet,Electronics,Islamabad,3,59450,178350,22100.8,46-55
+ORD-00801,2024-07-08,Customer_005,Webcam,Electronics,Quetta,1,14453,14453,2550.8,26-35
+ORD-00802,2025-11-05,Customer_138,Printer,Office,Faisalabad,4,39017,156068,35934.8,26-35
+ORD-00803,2025-07-18,Customer_040,USB Drive,Storage,Quetta,4,2646,10584,2337.01,36-45
+ORD-00804,2024-04-23,Customer_025,Headphones,Accessories,Quetta,6,9714,58284,12252.81,56+
+ORD-00805,2024-02-02,Customer_052,Mouse,Accessories,Karachi,1,1863,1863,176.35,26-35
+ORD-00806,2025-10-19,Customer_100,Webcam,Electronics,Hyderabad,4,5617,22468,1302.12,18-25
+ORD-00807,2025-09-12,Customer_019,Webcam,Electronics,Karachi,5,4804,24020,3400.96,36-45
+ORD-00808,2025-10-16,Customer_016,Monitor,Electronics,Islamabad,8,30240,241920,40404.22,26-35
+ORD-00809,2025-12-26,Customer_015,Tablet,Electronics,Faisalabad,7,83872,587104,83525.62,36-45
+ORD-00810,2024-03-13,Customer_078,Smartphone,Electronics,Karachi,5,178679,893395,53749.58,36-45
+ORD-00811,2025-06-28,Customer_099,Monitor,Electronics,Lahore,2,31633,63266,14632.98,26-35
+ORD-00812,2024-07-02,Customer_143,Monitor,Electronics,Hyderabad,4,62357,249428,51464.79,26-35
+ORD-00813,2025-10-15,Customer_148,Tablet,Electronics,Islamabad,7,78896,552272,42181.73,18-25
+ORD-00814,2024-07-03,Customer_141,Webcam,Electronics,Peshawar,7,5705,39935,3662.13,36-45
+ORD-00815,2025-09-06,Customer_114,Tablet,Electronics,Islamabad,6,73092,438552,39269.75,36-45
+ORD-00816,2025-10-10,Customer_111,Printer,Office,Faisalabad,6,42361,254166,38909.21,26-35
+ORD-00817,2025-01-19,Customer_141,Printer,Office,Hyderabad,4,54906,219624,40939.35,46-55
+ORD-00818,2025-02-10,Customer_001,Headphones,Accessories,Hyderabad,6,10412,62472,10112.65,18-25
+ORD-00819,2024-05-18,Customer_078,Laptop,Electronics,Karachi,5,168087,840435,45447.04,36-45
+ORD-00820,2024-01-23,Customer_071,Headphones,Accessories,Quetta,4,6519,26076,6882.24,36-45
+ORD-00821,2024-12-30,Customer_040,Tablet,Electronics,Lahore,3,36179,108537,6450.8,46-55
+ORD-00822,2024-08-26,Customer_066,Headphones,Accessories,Faisalabad,6,17575,105450,20619.58,26-35
+ORD-00823,2024-08-10,Customer_020,Headphones,Accessories,Hyderabad,2,12346,24692,3702.55,36-45
+ORD-00824,2025-12-07,Customer_148,Printer,Office,Faisalabad,8,29331,234648,40375.67,46-55
+ORD-00825,2025-08-13,Customer_098,Mouse,Accessories,Karachi,5,1106,5530,1286.82,56+
+ORD-00826,2025-03-20,Customer_107,Laptop,Electronics,Faisalabad,6,135603,813618,219634.65,26-35
+ORD-00827,2025-10-09,Customer_098,Mouse,Accessories,Karachi,4,893,3572,744.66,18-25
+ORD-00828,2024-06-02,Customer_084,Headphones,Accessories,Quetta,1,8231,8231,1522.59,36-45
+ORD-00829,2025-02-06,Customer_115,Monitor,Electronics,Faisalabad,3,28310,84930,18549.46,36-45
+ORD-00830,2025-02-07,Customer_038,Smartphone,Electronics,Lahore,2,98218,196436,31033.73,46-55
+ORD-00831,2024-02-20,Customer_141,Printer,Office,Peshawar,2,49185,98370,18971.65,46-55
+ORD-00832,2025-12-15,Customer_034,Headphones,Accessories,Faisalabad,2,9529,19058,3343.84,26-35
+ORD-00833,2025-02-08,Customer_147,Keyboard,Accessories,Lahore,8,6081,48648,4841.8,36-45
+ORD-00834,2025-03-16,Customer_083,Tablet,Electronics,Hyderabad,4,45880,183520,12463.03,26-35
+ORD-00835,2025-03-09,Customer_094,Smartphone,Electronics,Islamabad,2,69499,138998,30292.79,36-45
+ORD-00836,2024-01-25,Customer_079,Monitor,Electronics,Lahore,6,47578,285468,56656.63,26-35
+ORD-00837,2024-02-15,Customer_060,Printer,Office,Lahore,8,58840,470720,40695.92,36-45
+ORD-00838,2024-02-25,Customer_063,Printer,Office,Quetta,3,23623,70869,5534.37,18-25
+ORD-00839,2024-04-23,Customer_079,Keyboard,Accessories,Peshawar,5,1612,8060,1094.69,26-35
+ORD-00840,2025-07-04,Customer_055,Webcam,Electronics,Lahore,1,9437,9437,964.96,56+
+ORD-00841,2024-05-24,Customer_005,Tablet,Electronics,Peshawar,5,65966,329830,56320.64,26-35
+ORD-00842,2024-10-17,Customer_052,Smartphone,Electronics,Faisalabad,1,106966,106966,9902.9,36-45
+ORD-00843,2024-01-09,Customer_018,Smartphone,Electronics,Peshawar,5,53915,269575,44814.2,36-45
+ORD-00844,2024-10-26,Customer_099,Headphones,Accessories,Lahore,6,17160,102960,7925.13,46-55
+ORD-00845,2025-09-03,Customer_137,USB Drive,Storage,Karachi,2,1792,3584,613.46,46-55
+ORD-00846,2025-07-28,Customer_006,Keyboard,Accessories,Karachi,4,5601,22404,6535.2,46-55
+ORD-00847,2024-06-09,Customer_005,Monitor,Electronics,Islamabad,5,46860,234300,40412.82,26-35
+ORD-00848,2025-05-28,Customer_071,Printer,Office,Faisalabad,6,58975,353850,44437.03,26-35
+ORD-00849,2024-01-31,Customer_143,Laptop,Electronics,Islamabad,5,205169,1025845,150586.5,36-45
+ORD-00850,2025-11-03,Customer_036,Monitor,Electronics,Karachi,3,47399,142197,39003.76,46-55
+ORD-00851,2024-06-05,Customer_110,USB Drive,Storage,Islamabad,4,2209,8836,972.76,46-55
+ORD-00852,2024-07-30,Customer_036,Smartphone,Electronics,Quetta,6,157747,946482,175627.72,18-25
+ORD-00853,2025-12-06,Customer_135,Tablet,Electronics,Lahore,4,86530,346120,29256.63,18-25
+ORD-00854,2024-06-10,Customer_082,USB Drive,Storage,Karachi,3,3187,9561,2708.22,36-45
+ORD-00855,2024-05-29,Customer_008,Tablet,Electronics,Faisalabad,2,42067,84134,10886.89,56+
+ORD-00856,2025-10-14,Customer_071,Printer,Office,Lahore,7,44951,314657,39595.5,56+
+ORD-00857,2025-09-18,Customer_069,Monitor,Electronics,Quetta,2,33620,67240,6467.59,36-45
+ORD-00858,2024-01-27,Customer_092,Smartphone,Electronics,Karachi,4,100865,403460,43463.98,26-35
+ORD-00859,2025-04-25,Customer_096,Webcam,Electronics,Lahore,3,12230,36690,9595.7,18-25
+ORD-00860,2024-07-16,Customer_058,USB Drive,Storage,Karachi,8,2440,19520,1647.06,36-45
+ORD-00861,2024-08-15,Customer_052,USB Drive,Storage,Faisalabad,1,1605,1605,461.52,46-55
+ORD-00862,2025-03-25,Customer_126,Monitor,Electronics,Hyderabad,2,36604,73208,20628.24,26-35
+ORD-00863,2024-02-12,Customer_098,Printer,Office,Hyderabad,8,34173,273384,42890.92,36-45
+ORD-00864,2025-08-08,Customer_138,Printer,Office,Quetta,7,58075,406525,115772.13,56+
+ORD-00865,2024-02-13,Customer_063,Laptop,Electronics,Quetta,2,149193,298386,49002.47,18-25
+ORD-00866,2025-01-31,Customer_133,Tablet,Electronics,Faisalabad,7,78180,547260,32733.21,46-55
+ORD-00867,2024-11-07,Customer_074,Laptop,Electronics,Peshawar,4,128165,512660,81968.42,26-35
+ORD-00868,2024-02-25,Customer_133,Keyboard,Accessories,Lahore,7,3911,27377,5565.29,26-35
+ORD-00869,2024-04-25,Customer_047,Webcam,Electronics,Faisalabad,8,5481,43848,10114.05,18-25
+ORD-00870,2025-04-06,Customer_007,Smartphone,Electronics,Lahore,3,143040,429120,65822.64,36-45
+ORD-00871,2024-11-27,Customer_042,Webcam,Electronics,Hyderabad,4,11449,45796,3322.27,36-45
+ORD-00872,2025-10-11,Customer_093,Mouse,Accessories,Karachi,2,1735,3470,786.15,46-55
+ORD-00873,2025-06-07,Customer_041,Tablet,Electronics,Peshawar,7,77636,543452,134649.28,18-25
+ORD-00874,2024-12-09,Customer_145,Tablet,Electronics,Faisalabad,7,32877,230139,55708.62,18-25
+ORD-00875,2025-12-30,Customer_014,Keyboard,Accessories,Peshawar,3,8617,25851,2227.11,46-55
+ORD-00876,2025-04-01,Customer_074,Headphones,Accessories,Hyderabad,5,14962,74810,18115.81,36-45
+ORD-00877,2024-07-26,Customer_001,Keyboard,Accessories,Quetta,2,8860,17720,1468.86,26-35
+ORD-00878,2025-05-25,Customer_140,Headphones,Accessories,Faisalabad,1,10514,10514,1833.71,56+
+ORD-00879,2025-11-06,Customer_122,Laptop,Electronics,Peshawar,8,121179,969432,101032.71,18-25
+ORD-00880,2024-01-07,Customer_063,USB Drive,Storage,Quetta,8,825,6600,1322.01,26-35
+ORD-00881,2024-02-26,Customer_090,Headphones,Accessories,Karachi,4,3801,15204,1462.78,26-35
+ORD-00882,2025-09-09,Customer_077,Keyboard,Accessories,Islamabad,1,6964,6964,1354.66,26-35
+ORD-00883,2024-07-01,Customer_042,Mouse,Accessories,Hyderabad,1,1692,1692,260.97,18-25
+ORD-00884,2025-01-03,Customer_010,Headphones,Accessories,Karachi,3,10460,31380,7447.53,46-55
+ORD-00885,2024-03-10,Customer_110,Headphones,Accessories,Faisalabad,6,9038,54228,14879.21,56+
+ORD-00886,2024-05-04,Customer_071,Tablet,Electronics,Islamabad,2,49191,98382,16499.08,36-45
+ORD-00887,2024-08-02,Customer_015,Tablet,Electronics,Karachi,7,64383,450681,46177.38,18-25
+ORD-00888,2025-09-11,Customer_074,Smartphone,Electronics,Peshawar,2,166789,333578,77062.7,26-35
+ORD-00889,2025-09-30,Customer_091,Smartphone,Electronics,Lahore,6,108068,648408,117587.37,26-35
+ORD-00890,2025-05-24,Customer_127,Smartphone,Electronics,Faisalabad,8,176237,1409896,327513.46,36-45
+ORD-00891,2024-07-17,Customer_001,Keyboard,Accessories,Karachi,4,7304,29216,3582.52,36-45
+ORD-00892,2024-07-31,Customer_107,Laptop,Electronics,Peshawar,8,171980,1375840,342836.13,26-35
+ORD-00893,2025-10-14,Customer_055,Laptop,Electronics,Karachi,6,135829,814974,154929.72,26-35
+ORD-00894,2024-11-11,Customer_077,Monitor,Electronics,Quetta,5,41673,208365,51580.52,46-55
+ORD-00895,2025-12-03,Customer_086,Tablet,Electronics,Islamabad,6,80268,481608,24818.62,18-25
+ORD-00896,2024-12-12,Customer_123,USB Drive,Storage,Peshawar,1,1219,1219,120.08,26-35
+ORD-00897,2025-04-16,Customer_138,Laptop,Electronics,Islamabad,3,153110,459330,40809.9,26-35
+ORD-00898,2024-11-02,Customer_145,Webcam,Electronics,Hyderabad,7,4917,34419,8906.83,26-35
+ORD-00899,2024-12-05,Customer_091,Printer,Office,Karachi,1,31648,31648,6150.77,36-45
+ORD-00900,2025-01-19,Customer_137,Keyboard,Accessories,Faisalabad,5,8387,41935,2423.56,36-45
+ORD-00901,2024-11-11,Customer_081,Keyboard,Accessories,Hyderabad,7,3035,21245,4223.46,56+
+ORD-00902,2024-08-31,Customer_096,Laptop,Electronics,Peshawar,5,144246,721230,51711.79,26-35
+ORD-00903,2024-04-24,Customer_096,Headphones,Accessories,Faisalabad,4,11603,46412,5828.4,56+
+ORD-00904,2025-06-02,Customer_007,Laptop,Electronics,Faisalabad,4,209715,838860,61363.47,36-45
+ORD-00905,2025-05-10,Customer_135,Webcam,Electronics,Islamabad,3,7116,21348,2882.6,26-35
+ORD-00906,2025-06-12,Customer_034,Printer,Office,Lahore,3,24439,73317,18735.03,36-45
+ORD-00907,2025-06-18,Customer_030,Laptop,Electronics,Karachi,8,140801,1126408,257293.38,36-45
+ORD-00908,2024-03-30,Customer_086,Headphones,Accessories,Peshawar,1,14256,14256,3735.51,36-45
+ORD-00909,2024-11-15,Customer_006,Laptop,Electronics,Quetta,2,158233,316466,76440.79,18-25
+ORD-00910,2024-10-20,Customer_071,Headphones,Accessories,Quetta,4,8257,33028,3307.39,36-45
+ORD-00911,2024-06-10,Customer_071,Printer,Office,Karachi,8,25710,205680,24303.88,26-35
+ORD-00912,2025-07-16,Customer_082,Laptop,Electronics,Islamabad,2,117076,234152,43466.15,56+
+ORD-00913,2024-03-13,Customer_080,Keyboard,Accessories,Quetta,5,6202,31010,3448.51,26-35
+ORD-00914,2025-04-27,Customer_013,Printer,Office,Karachi,8,21324,170592,14077.0,46-55
+ORD-00915,2024-07-02,Customer_115,USB Drive,Storage,Quetta,1,852,852,133.44,36-45
+ORD-00916,2025-12-31,Customer_137,Printer,Office,Karachi,5,39779,198895,50591.03,26-35
+ORD-00917,2025-12-16,Customer_120,Webcam,Electronics,Karachi,3,5522,16566,4194.72,36-45
+ORD-00918,2025-04-21,Customer_121,Webcam,Electronics,Lahore,5,14558,72790,16563.65,36-45
+ORD-00919,2025-01-07,Customer_101,Monitor,Electronics,Lahore,3,65431,196293,22478.14,36-45
+ORD-00920,2024-03-07,Customer_122,Printer,Office,Karachi,6,47706,286236,49197.29,36-45
+ORD-00921,2024-10-16,Customer_090,Printer,Office,Quetta,8,48227,385816,100868.34,36-45
+ORD-00922,2024-04-19,Customer_084,Smartphone,Electronics,Quetta,3,173155,519465,39340.67,46-55
+ORD-00923,2025-02-27,Customer_062,Mouse,Accessories,Quetta,5,4576,22880,3436.67,36-45
+ORD-00924,2024-12-14,Customer_054,Monitor,Electronics,Faisalabad,3,56612,169836,24788.26,56+
+ORD-00925,2024-12-16,Customer_140,Smartphone,Electronics,Hyderabad,7,154125,1078875,206931.24,36-45
+ORD-00926,2025-12-29,Customer_147,Monitor,Electronics,Faisalabad,3,68424,205272,44626.4,26-35
+ORD-00927,2024-11-29,Customer_143,Webcam,Electronics,Karachi,2,13702,27404,5453.91,26-35
+ORD-00928,2024-03-12,Customer_028,Webcam,Electronics,Hyderabad,3,9046,27138,7842.09,36-45
+ORD-00929,2025-11-07,Customer_016,Smartphone,Electronics,Karachi,7,125828,880796,152883.1,36-45
+ORD-00930,2025-10-13,Customer_001,Monitor,Electronics,Faisalabad,3,63061,189183,52179.32,18-25
+ORD-00931,2025-02-03,Customer_148,Keyboard,Accessories,Peshawar,3,5210,15630,2857.38,26-35
+ORD-00932,2024-11-02,Customer_146,Monitor,Electronics,Faisalabad,4,69663,278652,75056.68,36-45
+ORD-00933,2024-12-18,Customer_023,Headphones,Accessories,Quetta,7,14760,103320,30546.05,18-25
+ORD-00934,2024-10-28,Customer_016,Laptop,Electronics,Islamabad,7,201101,1407707,115275.61,18-25
+ORD-00935,2025-01-02,Customer_029,Tablet,Electronics,Faisalabad,1,30055,30055,6787.58,36-45
+ORD-00936,2025-08-27,Customer_101,Headphones,Accessories,Hyderabad,1,6854,6854,1082.44,56+
+ORD-00937,2025-07-12,Customer_055,Printer,Office,Hyderabad,7,44609,312263,45400.31,36-45
+ORD-00938,2025-01-28,Customer_093,Keyboard,Accessories,Faisalabad,8,2639,21112,2049.06,56+
+ORD-00939,2025-11-17,Customer_033,USB Drive,Storage,Lahore,3,1681,5043,1509.69,46-55
+ORD-00940,2025-05-13,Customer_112,Laptop,Electronics,Lahore,2,174985,349970,18872.81,26-35
+ORD-00941,2025-12-13,Customer_109,Mouse,Accessories,Quetta,3,4206,12618,3344.25,46-55
+ORD-00942,2025-04-05,Customer_099,Keyboard,Accessories,Islamabad,8,5673,45384,7081.32,26-35
+ORD-00943,2025-08-14,Customer_128,Monitor,Electronics,Faisalabad,3,52837,158511,31883.43,46-55
+ORD-00944,2025-08-13,Customer_094,Monitor,Electronics,Karachi,5,51924,259620,73119.67,36-45
+ORD-00945,2025-08-17,Customer_124,Laptop,Electronics,Hyderabad,8,182390,1459120,207406.1,26-35
+ORD-00946,2024-03-21,Customer_134,Mouse,Accessories,Quetta,3,3089,9267,1540.49,18-25
+ORD-00947,2025-11-10,Customer_020,Mouse,Accessories,Hyderabad,4,4670,18680,3879.2,56+
+ORD-00948,2024-12-17,Customer_137,Tablet,Electronics,Faisalabad,5,70176,350880,22173.36,18-25
+ORD-00949,2025-04-25,Customer_147,Laptop,Electronics,Hyderabad,8,149511,1196088,213101.95,56+
+ORD-00950,2024-10-28,Customer_075,Printer,Office,Lahore,7,41128,287896,83531.68,46-55
+ORD-00951,2024-09-23,Customer_016,Laptop,Electronics,Hyderabad,5,185285,926425,228137.15,36-45
+ORD-00952,2024-10-25,Customer_007,Webcam,Electronics,Islamabad,3,13385,40155,2525.95,56+
+ORD-00953,2024-10-11,Customer_065,Webcam,Electronics,Lahore,2,6077,12154,2143.95,56+
+ORD-00954,2024-01-15,Customer_029,Smartphone,Electronics,Quetta,5,112146,560730,148293.23,46-55
+ORD-00955,2024-06-28,Customer_067,Keyboard,Accessories,Faisalabad,3,6899,20697,3345.95,26-35
+ORD-00956,2024-02-03,Customer_088,Monitor,Electronics,Karachi,8,36849,294792,73651.72,46-55
+ORD-00957,2025-02-26,Customer_099,Keyboard,Accessories,Lahore,3,8361,25083,4364.12,18-25
+ORD-00958,2024-12-19,Customer_014,Webcam,Electronics,Hyderabad,3,7454,22362,4348.05,36-45
+ORD-00959,2025-02-12,Customer_122,Headphones,Accessories,Islamabad,2,3860,7720,709.47,26-35
+ORD-00960,2025-02-03,Customer_122,Webcam,Electronics,Islamabad,4,10222,40888,9031.24,36-45
+ORD-00961,2025-04-04,Customer_098,Keyboard,Accessories,Hyderabad,7,1597,11179,1366.05,36-45
+ORD-00962,2025-10-14,Customer_091,Printer,Office,Faisalabad,1,24380,24380,6812.46,36-45
+ORD-00963,2024-04-10,Customer_066,USB Drive,Storage,Hyderabad,5,1872,9360,1100.56,46-55
+ORD-00964,2024-09-04,Customer_050,Smartphone,Electronics,Quetta,7,160876,1126132,273974.12,56+
+ORD-00965,2025-11-19,Customer_003,Printer,Office,Faisalabad,3,38530,115590,21604.13,18-25
+ORD-00966,2024-04-16,Customer_115,Mouse,Accessories,Islamabad,1,4168,4168,310.2,26-35
+ORD-00967,2024-01-25,Customer_024,Monitor,Electronics,Karachi,5,41508,207540,20394.93,18-25
+ORD-00968,2024-05-02,Customer_023,Smartphone,Electronics,Faisalabad,4,71926,287704,65314.21,46-55
+ORD-00969,2025-10-25,Customer_145,Smartphone,Electronics,Faisalabad,3,138555,415665,88993.32,36-45
+ORD-00970,2024-10-28,Customer_120,Keyboard,Accessories,Hyderabad,2,7198,14396,1382.96,56+
+ORD-00971,2025-12-09,Customer_083,Mouse,Accessories,Islamabad,8,3064,24512,5940.23,26-35
+ORD-00972,2025-01-26,Customer_100,Keyboard,Accessories,Islamabad,2,3771,7542,1842.33,18-25
+ORD-00973,2024-07-01,Customer_113,Laptop,Electronics,Karachi,5,215253,1076265,272510.53,46-55
+ORD-00974,2025-10-22,Customer_126,Webcam,Electronics,Karachi,4,13999,55996,8296.29,56+
+ORD-00975,2024-04-18,Customer_114,Keyboard,Accessories,Hyderabad,7,3289,23023,4684.99,26-35
+ORD-00976,2025-08-08,Customer_065,Headphones,Accessories,Faisalabad,2,3571,7142,487.3,26-35
+ORD-00977,2025-10-17,Customer_001,Webcam,Electronics,Karachi,1,12154,12154,1059.99,18-25
+ORD-00978,2025-02-04,Customer_148,USB Drive,Storage,Karachi,5,1120,5600,1260.08,56+
+ORD-00979,2024-03-12,Customer_139,Tablet,Electronics,Lahore,8,61335,490680,78025.19,26-35
+ORD-00980,2025-05-08,Customer_032,Laptop,Electronics,Quetta,7,215063,1505441,334682.61,26-35
+ORD-00981,2025-02-14,Customer_015,Tablet,Electronics,Hyderabad,6,51852,311112,68587.42,18-25
+ORD-00982,2025-04-15,Customer_075,Mouse,Accessories,Hyderabad,6,3585,21510,1508.16,46-55
+ORD-00983,2025-01-28,Customer_049,Monitor,Electronics,Islamabad,3,61338,184014,11010.07,18-25
+ORD-00984,2025-05-13,Customer_022,USB Drive,Storage,Hyderabad,2,3083,6166,1370.15,26-35
+ORD-00985,2024-01-26,Customer_062,Webcam,Electronics,Peshawar,4,6292,25168,1483.01,36-45
+ORD-00986,2025-05-26,Customer_137,USB Drive,Storage,Faisalabad,2,2714,5428,1144.5,36-45
+ORD-00987,2024-12-11,Customer_011,Webcam,Electronics,Peshawar,1,4606,4606,620.99,56+
+ORD-00988,2025-07-03,Customer_039,Mouse,Accessories,Hyderabad,4,4554,18216,5191.97,26-35
+ORD-00989,2024-05-24,Customer_126,Smartphone,Electronics,Hyderabad,4,58883,235532,13948.07,36-45
+ORD-00990,2024-02-16,Customer_063,Laptop,Electronics,Hyderabad,8,208905,1671240,467119.55,18-25
+ORD-00991,2024-11-10,Customer_025,Keyboard,Accessories,Peshawar,1,2911,2911,605.97,26-35
+ORD-00992,2024-04-18,Customer_030,Smartphone,Electronics,Peshawar,3,56766,170298,43332.33,18-25
+ORD-00993,2025-03-12,Customer_087,Smartphone,Electronics,Faisalabad,4,56543,226172,56794.82,26-35
+ORD-00994,2025-08-12,Customer_140,USB Drive,Storage,Lahore,6,994,5964,1753.2,26-35
+ORD-00995,2024-12-09,Customer_017,Printer,Office,Karachi,4,20987,83948,16644.48,56+
+ORD-00996,2025-12-14,Customer_095,Headphones,Accessories,Quetta,3,15411,46233,7110.11,18-25
+ORD-00997,2024-02-11,Customer_035,Keyboard,Accessories,Karachi,8,3495,27960,7868.47,26-35
+ORD-00998,2025-05-13,Customer_021,Smartphone,Electronics,Karachi,7,81354,569478,30699.18,26-35
+ORD-00999,2025-10-29,Customer_073,Laptop,Electronics,Peshawar,3,211390,634170,45841.18,56+
+ORD-01000,2024-10-04,Customer_134,Webcam,Electronics,Peshawar,3,7377,22131,1898.22,46-55
